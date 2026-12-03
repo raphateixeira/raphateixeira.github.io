@@ -100,7 +100,6 @@ page-layout: full
         <div class="site-chips">
           <a href="https://raphateixeira.github.io/ConversoresCCCC/">Conversores CC-CC</a>
           <a href="https://raphateixeira.github.io/InversorTrifasico/">Inversor trifásico</a>
-          <a href="https://raphateixeira.github.io/ControleCC2CC/">ControleCC2CC</a>
         </div>
       </div>
     </div>

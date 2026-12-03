@@ -29,8 +29,8 @@ Projeto de controladores e identificação de dinâmicas diretamente a partir de
 
 Modelagem, identificação e controle de conversores sobre a plataforma LAUNCHXL-F28379D.
 
-- [ControleCC2CC](https://raphateixeira.github.io/ControleCC2CC/) — IC: identificação (MQC/MQR) e controle (PI, MPC, DeePC) dos conversores Buck, Boost e Buck-Boost.
 - [Conversores CC-CC](https://raphateixeira.github.io/ConversoresCCCC/) — Buck, controle RST do Buck e a IC de Buck, Boost e Buck-Boost:
+  - [Buck, Boost e Buck-Boost](https://raphateixeira.github.io/ConversoresCCCC/#cc2cc) — IC: identificação (MQC/MQR) e controle (PI, MPC, DeePC) dos três conversores;
   - [Conversor Buck](https://raphateixeira.github.io/ConversoresCCCC/#buck) — IC: modelagem, identificação e controle de uma fonte CC baseada em retificador e conversor Buck;
 - [Inversor trifásico](https://raphateixeira.github.io/InversorTrifasico/) — da carga RL na bancada à conexão com a rede, da simulação ao firmware e aos ensaios:
   - [Inversor trifásico com carga RL](https://raphateixeira.github.io/InversorTrifasico/#carga-rl) — IC: identificação (MQC/RLS) e controle de corrente (PI-dq, PR-αβ, FCS-MPC) de um inversor a GaN;
