@@ -98,9 +98,8 @@ page-layout: full
         <h3>Eletrônica de potência</h3>
         <p>Conversores CC-CC e inversores trifásicos, da modelagem ao firmware na LAUNCHXL-F28379D.</p>
         <div class="site-chips">
-          <a href="https://raphateixeira.github.io/ConversoresPotencia/">Conversores de Potência</a>
-          <a href="https://raphateixeira.github.io/ConversoresPotencia/#buck">Conversor Buck</a>
-          <a href="https://raphateixeira.github.io/ConversoresPotencia/#inversor">Inversor trifásico</a>
+          <a href="https://raphateixeira.github.io/ConversoresCCCC/">Conversores CC-CC</a>
+          <a href="https://raphateixeira.github.io/InversorTrifasico/">Inversor trifásico</a>
           <a href="https://raphateixeira.github.io/ControleCC2CC/">ControleCC2CC</a>
         </div>
       </div>
@@ -109,9 +108,9 @@ page-layout: full
       <span class="site-linha-num">03</span>
       <div>
         <h3>Controle preditivo</h3>
-        <p>FCS-MPC, MPC adaptativo com identificação recursiva (RLS) e máquinas elétricas como o DFIG.</p>
+        <p>FCS-MPC, MPC adaptativo com identificação recursiva (RLS) e controle preditivo direto dos dados.</p>
         <div class="site-chips">
-          <a href="https://raphateixeira.github.io/ConversoresPotencia/#dfig">DFIG</a>
+          <a href="https://raphateixeira.github.io/InversorTrifasico/#conectado-rede">Inversor conectado à rede</a>
           <a href="https://raphateixeira.github.io/ProjetosCCS/">ProjetosCCS</a>
         </div>
       </div>

@@ -30,18 +30,18 @@ Projeto de controladores e identificação de dinâmicas diretamente a partir de
 Modelagem, identificação e controle de conversores sobre a plataforma LAUNCHXL-F28379D.
 
 - [ControleCC2CC](https://raphateixeira.github.io/ControleCC2CC/) — IC: identificação (MQC/MQR) e controle (PI, MPC, DeePC) dos conversores Buck, Boost e Buck-Boost.
-- [Conversores de Potência](https://raphateixeira.github.io/ConversoresPotencia/) — repositório que reúne o conversor Buck, o inversor trifásico e o gerador DFIG, da simulação ao firmware e aos ensaios:
-  - [Conversor Buck](https://raphateixeira.github.io/ConversoresPotencia/#buck) — IC: modelagem, identificação e controle de uma fonte CC baseada em retificador e conversor Buck;
-  - [Inversor trifásico com carga RL](https://raphateixeira.github.io/ConversoresPotencia/#carga-rl) — IC: identificação (MQC/RLS) e controle de corrente (PI-dq, PR-αβ, FCS-MPC) de um inversor a GaN;
-  - [Inversor conectado à rede](https://raphateixeira.github.io/ConversoresPotencia/#conectado-rede) — simulações VSI01–VSI09: PI, MPC-FSC, identificação ARX/RLS, MPC adaptativo e aprendizagem por reforço.
+- [Conversores CC-CC](https://raphateixeira.github.io/ConversoresCCCC/) — Buck, controle RST do Buck e a IC de Buck, Boost e Buck-Boost:
+  - [Conversor Buck](https://raphateixeira.github.io/ConversoresCCCC/#buck) — IC: modelagem, identificação e controle de uma fonte CC baseada em retificador e conversor Buck;
+- [Inversor trifásico](https://raphateixeira.github.io/InversorTrifasico/) — da carga RL na bancada à conexão com a rede, da simulação ao firmware e aos ensaios:
+  - [Inversor trifásico com carga RL](https://raphateixeira.github.io/InversorTrifasico/#carga-rl) — IC: identificação (MQC/RLS) e controle de corrente (PI-dq, PR-αβ, FCS-MPC) de um inversor a GaN;
+  - [Inversor conectado à rede](https://raphateixeira.github.io/InversorTrifasico/#conectado-rede) — simulações VSI01–VSI09: PI, MPC-FSC, identificação ARX/RLS, MPC adaptativo e aprendizagem por reforço.
 - [ProjetosCCS](https://raphateixeira.github.io/ProjetosCCS/) — a placa LAUNCHXL-F28379D e os ensaios com o filtro Sallen-Key.
 :::
 
 ::: {.site-cartao}
-### Controle preditivo e máquinas elétricas
+### Controle preditivo
 
-- [Gerador DFIG](https://raphateixeira.github.io/ConversoresPotencia/#dfig) — controle preditivo de conjunto finito (FCS-MPC) de um gerador de indução duplamente alimentado, com modelos ARX/RST.
-- [Inversor conectado à rede](https://raphateixeira.github.io/ConversoresPotencia/#conectado-rede) — simulações do VSI trifásico conectado à rede: PI, MPC-FSC, identificação ARX/RLS, MPC adaptativo e aprendizagem por reforço.
+- [Inversor conectado à rede](https://raphateixeira.github.io/InversorTrifasico/#conectado-rede) — simulações do VSI trifásico conectado à rede: PI, MPC-FSC, identificação ARX/RLS, MPC adaptativo e aprendizagem por reforço.
 :::
 
 ::: {.site-cartao}
