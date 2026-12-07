@@ -29,19 +29,19 @@ Projeto de controladores e identificação de dinâmicas diretamente a partir de
 
 Modelagem, identificação e controle de conversores sobre a plataforma LAUNCHXL-F28379D.
 
-- [Conversores CC-CC](https://raphateixeira.github.io/ConversoresCCCC/) — Buck, controle RST do Buck e a IC de Buck, Boost e Buck-Boost:
-  - [Buck, Boost e Buck-Boost](https://raphateixeira.github.io/ConversoresCCCC/#cc2cc) — IC: identificação (MQC/MQR) e controle (PI, MPC, DeePC) dos três conversores;
-  - [Conversor Buck](https://raphateixeira.github.io/ConversoresCCCC/#buck) — IC: modelagem, identificação e controle de uma fonte CC baseada em retificador e conversor Buck;
-- [Inversor trifásico](https://raphateixeira.github.io/InversorTrifasico/) — da carga RL na bancada à conexão com a rede, da simulação ao firmware e aos ensaios:
-  - [Inversor trifásico com carga RL](https://raphateixeira.github.io/InversorTrifasico/#carga-rl) — IC: identificação (MQC/RLS) e controle de corrente (PI-dq, PR-αβ, FCS-MPC) de um inversor a GaN;
-  - [Inversor conectado à rede](https://raphateixeira.github.io/InversorTrifasico/#conectado-rede) — simulações VSI01–VSI09: PI, MPC-FSC, identificação ARX/RLS, MPC adaptativo e aprendizagem por reforço.
-- [ProjetosCCS](https://raphateixeira.github.io/ProjetosCCS/) — a placa LAUNCHXL-F28379D e os ensaios com o filtro Sallen-Key.
+- [Conversores CC-CC](https://linceufpa.github.io/ConversoresCCCC/) — Buck, controle RST do Buck e a IC de Buck, Boost e Buck-Boost:
+  - [Buck, Boost e Buck-Boost](https://linceufpa.github.io/ConversoresCCCC/#cc2cc) — IC: identificação (MQC/MQR) e controle (PI, MPC, DeePC) dos três conversores;
+  - [Conversor Buck](https://linceufpa.github.io/ConversoresCCCC/#buck) — IC: modelagem, identificação e controle de uma fonte CC baseada em retificador e conversor Buck;
+- [Inversor trifásico](https://linceufpa.github.io/InversorTrifasico/) — da carga RL na bancada à conexão com a rede, da simulação ao firmware e aos ensaios:
+  - [Inversor trifásico com carga RL](https://linceufpa.github.io/InversorTrifasico/#carga-rl) — IC: identificação (MQC/RLS) e controle de corrente (PI-dq, PR-αβ, FCS-MPC) de um inversor a GaN;
+  - [Inversor conectado à rede](https://linceufpa.github.io/InversorTrifasico/#conectado-rede) — simulações VSI01–VSI09: PI, MPC-FSC, identificação ARX/RLS, MPC adaptativo e aprendizagem por reforço.
+- [ProjetosCCS](https://linceufpa.github.io/ProjetosCCS/) — a placa LAUNCHXL-F28379D e os ensaios com o filtro Sallen-Key.
 :::
 
 ::: {.site-cartao}
 ### Controle preditivo
 
-- [Inversor conectado à rede](https://raphateixeira.github.io/InversorTrifasico/#conectado-rede) — simulações do VSI trifásico conectado à rede: PI, MPC-FSC, identificação ARX/RLS, MPC adaptativo e aprendizagem por reforço.
+- [Inversor conectado à rede](https://linceufpa.github.io/InversorTrifasico/#conectado-rede) — simulações do VSI trifásico conectado à rede: PI, MPC-FSC, identificação ARX/RLS, MPC adaptativo e aprendizagem por reforço.
 :::
 
 ::: {.site-cartao}
@@ -54,8 +54,8 @@ Modelagem, identificação e controle de conversores sobre a plataforma LAUNCHXL
 ::: {.site-cartao}
 ### Aprendizagem de máquina aplicada
 
-- [Análise DGA](https://raphateixeira.github.io/Orientacoes/AnaliseDGA/) — mestrado: diagnóstico de faltas em transformadores por análise de gases dissolvidos (ANN, KNN, Duval).
-- [Diagnóstico de malária](https://raphateixeira.github.io/Orientacoes/DiagnosticoMalaria/) — mestrado: diagnóstico de malária em esfregaços sanguíneos por aprendizagem profunda.
+- [Análise DGA](https://linceufpa.github.io/AnaliseDGA/) — mestrado: diagnóstico de faltas em transformadores por análise de gases dissolvidos (ANN, KNN, Duval).
+- [Diagnóstico de malária](https://linceufpa.github.io/DiagnosticoMalaria/) — mestrado: diagnóstico de malária em esfregaços sanguíneos por aprendizagem profunda.
 - **IdentificacaoJusante** (repositório privado do [LINCE](https://linceufpa.github.io/Projetos/)) — mestrado: previsão do nível de jusante da UHE Tucuruí por redes neurais e MPC.
 :::
 

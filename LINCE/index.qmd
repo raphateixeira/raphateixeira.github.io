@@ -58,5 +58,5 @@ identificação e controle do inversor com carga RL.
 
 - [Projeto Aeropêndulo](https://raphateixeira.github.io/Projeto-Aeropendulo/) — identificação de um modelo linear do aeropêndulo.
 - [Laboratório Virtual](https://raphateixeira.github.io/LabVirtual/) — modelagem e controle de sistemas dinâmicos (maglev, drone, motor CC, pêndulos).
-- [Inversor Trifásico](https://raphateixeira.github.io/InversorTrifasico/) e [Conversores CC-CC](https://raphateixeira.github.io/ConversoresCCCC/) — firmware, ensaios e simulações na LAUNCHXL-F28379D.
-- [ProjetosCCS](https://raphateixeira.github.io/ProjetosCCS/) — a placa LAUNCHXL-F28379D e os ensaios com o filtro Sallen-Key.
+- [Inversor Trifásico](https://linceufpa.github.io/InversorTrifasico/) e [Conversores CC-CC](https://linceufpa.github.io/ConversoresCCCC/) — firmware, ensaios e simulações na LAUNCHXL-F28379D.
+- [ProjetosCCS](https://linceufpa.github.io/ProjetosCCS/) — a placa LAUNCHXL-F28379D e os ensaios com o filtro Sallen-Key.

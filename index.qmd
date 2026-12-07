@@ -98,8 +98,8 @@ page-layout: full
         <h3>Eletrônica de potência</h3>
         <p>Conversores CC-CC e inversores trifásicos, da modelagem ao firmware na LAUNCHXL-F28379D.</p>
         <div class="site-chips">
-          <a href="https://raphateixeira.github.io/ConversoresCCCC/">Conversores CC-CC</a>
-          <a href="https://raphateixeira.github.io/InversorTrifasico/">Inversor trifásico</a>
+          <a href="https://linceufpa.github.io/ConversoresCCCC/">Conversores CC-CC</a>
+          <a href="https://linceufpa.github.io/InversorTrifasico/">Inversor trifásico</a>
         </div>
       </div>
     </div>
@@ -109,8 +109,8 @@ page-layout: full
         <h3>Controle preditivo</h3>
         <p>FCS-MPC, MPC adaptativo com identificação recursiva (RLS) e controle preditivo direto dos dados.</p>
         <div class="site-chips">
-          <a href="https://raphateixeira.github.io/InversorTrifasico/#conectado-rede">Inversor conectado à rede</a>
-          <a href="https://raphateixeira.github.io/ProjetosCCS/">ProjetosCCS</a>
+          <a href="https://linceufpa.github.io/InversorTrifasico/#conectado-rede">Inversor conectado à rede</a>
+          <a href="https://linceufpa.github.io/ProjetosCCS/">ProjetosCCS</a>
         </div>
       </div>
     </div>
