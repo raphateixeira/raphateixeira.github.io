@@ -1,0 +1,30 @@
+---
+title: "Página não encontrada"
+toc: false
+---
+
+```{=html}
+<script>
+// Projetos que passaram para o LINCE (linceufpa) em 2026-12-06: os endereços antigos
+// raphateixeira.github.io/<Repo>/... seguem para linceufpa.github.io/<Repo>/...
+(function () {
+  var p = location.pathname, h = location.hash;
+  var lince = "https://linceufpa.github.io";
+  var m = p.match(/^\/(ConversoresCCCC|InversorTrifasico|ProjetosCCS)(\/.*)?$/);
+  if (m) { location.replace(lince + "/" + m[1] + (m[2] || "/") + location.search + h); return; }
+  m = p.match(/^\/Orientacoes\/(AnaliseDGA|DiagnosticoMalaria|PIDAlgoritmoGenetico)(\/.*)?$/);
+  if (m) { location.replace(lince + "/" + m[1] + (m[2] || "/") + h); return; }
+  if (/^\/Orientacoes\/?(index\.html)?$/.test(p)) {
+    var ancora = { "#analise-dga": "/AnaliseDGA/", "#malaria": "/DiagnosticoMalaria/", "#pid-ag": "/PIDAlgoritmoGenetico/" };
+    location.replace(lince + (ancora[h] || "/Pesquisadores/")); return;
+  }
+})();
+</script>
+```
+
+A página procurada não existe ou mudou de endereço.
+
+Os projetos do laboratório (inversor trifásico, conversores CC-CC, projetos do CCS, microrrede e as
+orientações concluídas) estão agora no site do **[LINCE](https://linceufpa.github.io/)**.
+
+[← Página inicial](/index.html)
