@@ -64,7 +64,7 @@ page-layout: full
     </li>
     <li>
       <span class="site-data">2026</span>
-      <span class="site-novidade">Defesas de mestrado no PPCA: <strong>Raphael Saraiva Sousa</strong> (diagnóstico de malária por aprendizagem profunda) e <strong>Wanderley Pereira dos Santos</strong> (previsão do nível de jusante da UHE Tucuruí).</span>
+      <span class="site-novidade">Defesa de mestrado no PPCA: <strong>Raphael Saraiva Sousa</strong> (diagnóstico de malária por aprendizagem profunda).</span>
     </li>
     <li>
       <span class="site-data">2025</span>

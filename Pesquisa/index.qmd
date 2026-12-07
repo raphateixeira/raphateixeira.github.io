@@ -56,7 +56,18 @@ Modelagem, identificação e controle de conversores sobre a plataforma LAUNCHXL
 
 - [Análise DGA](https://linceufpa.github.io/AnaliseDGA/) — mestrado: diagnóstico de faltas em transformadores por análise de gases dissolvidos (ANN, KNN, Duval).
 - [Diagnóstico de malária](https://linceufpa.github.io/DiagnosticoMalaria/) — mestrado: diagnóstico de malária em esfregaços sanguíneos por aprendizagem profunda.
-- [Nível de jusante da UHE Tucuruí](https://linceufpa.github.io/Publicacoes/) — mestrado: previsão do nível de jusante da UHE Tucuruí por redes neurais (dissertação, CBA 2024, Simpósio NDAE 2026); novos resultados em repositório privado do LINCE.
 :::
 
+:::
+
+::: {.site-cartao}
+### Nível de jusante da UHE Tucuruí
+
+Previsão do nível de jusante da UHE Tucuruí por redes neurais (mestrado de Wanderley Pereira dos Santos, PPCA, 2026).
+Todo o material está no site do [LINCE](https://linceufpa.github.io/).
+
+![Nível de jusante real e previsto por redes LSTM (modelos H1–H3) a 1, 5 e 10 h à frente, na validação (Simpósio NDAE 2026).](../imagens/jusante_previsao_lstm.png){fig-alt="Nível de jusante real e previsto por redes LSTM a 1, 5 e 10 horas"}
+
+- [Publicações no site do LINCE](https://linceufpa.github.io/Publicacoes/): dissertação, artigo no CBA 2024 e no Simpósio do NDAE 2026.
+- [Dissertação no repositório institucional da UFPA](https://repositorio.ufpa.br/items/9e24becc-5512-4e8c-8e5a-f0ed069fd456).
 :::
