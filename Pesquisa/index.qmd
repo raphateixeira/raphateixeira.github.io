@@ -21,7 +21,11 @@ Inteligência Computacional Aplicados a Conversores de Potência e Acionamentos 
 Projeto de controladores e identificação de dinâmicas diretamente a partir de dados.
 
 - [DeePC](https://raphateixeira.github.io/DeePC/) — controle preditivo direto dos dados: fundamentos (lema de Willems, regularização, exemplos comentados) e a aplicação ao controle de corrente do inversor trifásico com os dados reais da bancada.
-- [Controle baseado em dados](https://raphateixeira.github.io/Notas/#controle-dados) — notas sobre operadores de Koopman, SINDy e aprendizagem por reforço, com um panorama de como as técnicas se interconectam.
+- [Koopman](https://raphateixeira.github.io/Koopman/) — linearização global de sistemas não lineares e Koopman-MPC
+- [DMD e EDMD](https://raphateixeira.github.io/DMD-EDMD/) — decomposição em modos dinâmicos e sua extensão: algoritmos e prática
+- [SINDy](https://raphateixeira.github.io/SINDy/) — identificação esparsa de dinâmicas não lineares
+- [Aprendizagem por reforço](https://raphateixeira.github.io/RL/) — MDPs, Bellman e Q-learning × LQR
+- [Panorama](https://raphateixeira.github.io/Notas/fundamentos/controle-baseado-dados/) — como as técnicas se interconectam
 :::
 
 ::: {.site-cartao}
