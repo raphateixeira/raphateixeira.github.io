@@ -124,7 +124,7 @@ page-layout: full
         <h3>Identificação de sistemas</h3>
         <p>Modelagem a partir de dados: sinais PRBS, modelos ARX e estimação por mínimos quadrados.</p>
         <div class="site-chips">
-          <a href="https://raphateixeira.github.io/Notas/fundamentos/identificacao-sistemas/">Notas de identificação</a>
+          <a href="https://raphateixeira.github.io/IdentificacaoSistemas/">Notas de identificação</a>
         </div>
       </div>
     </div>

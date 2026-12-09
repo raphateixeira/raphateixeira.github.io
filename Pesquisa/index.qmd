@@ -51,7 +51,7 @@ Modelagem, identificação e controle de conversores sobre a plataforma LAUNCHXL
 ::: {.site-cartao}
 ### Identificação de sistemas
 
-- [Notas de identificação](https://raphateixeira.github.io/Notas/fundamentos/identificacao-sistemas/) — ajuste de reta, PRBS, modelos ARX e modelos LIT por mínimos quadrados.
+- [Notas de identificação](https://raphateixeira.github.io/IdentificacaoSistemas/) — ajuste de reta, PRBS, modelos ARX e modelos LIT por mínimos quadrados.
 - [Projeto Aeropêndulo](https://raphateixeira.github.io/Projeto-Aeropendulo/) — identificação de um modelo linear do aeropêndulo a partir de sinais PRBS.
 :::
 
