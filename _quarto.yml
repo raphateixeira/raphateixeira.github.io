@@ -30,6 +30,8 @@ website:
         href: https://raphateixeira.github.io/Notas/
       - text: "Documentos"
         href: Documentos/index.qmd
+      - text: "Mapa"
+        href: Mapa/index.qmd
     right:
       - icon: github
         href: https://github.com/raphateixeira

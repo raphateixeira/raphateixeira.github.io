@@ -655,3 +655,54 @@ body {
     color: #8FA0BC;
   }
 }
+
+// --- Mapa (Mapa/index.qmd, gerado por scripts/gerar_mapa.py) ---
+.mapa-resumo {
+  background: $fundo;
+  border-left: 4px solid $azul;
+  padding: 0.8rem 1.1rem;
+  margin: 1rem 0 1.2rem;
+}
+.mapa-tenue {
+  color: $muted;
+  font-size: 0.9em;
+  font-weight: normal;
+}
+.mapa-aviso {
+  color: $vermelho-texto;
+  font-size: 0.9em;
+}
+.mapa-slide {
+  display: inline-block;
+  font-size: 0.72em;
+  line-height: 1.4;
+  padding: 0 0.4em;
+  border: 1px solid $azul;
+  border-radius: 3px;
+  color: $azul;
+  vertical-align: middle;
+}
+details.mapa-repo {
+  border: 1px solid $linha;
+  border-radius: 6px;
+  padding: 0.5rem 0.9rem;
+  margin: 0.5rem 0;
+  background: #fff;
+  > summary {
+    cursor: pointer;
+    color: $azul-escuro;
+  }
+  &[open] > summary {
+    margin-bottom: 0.5rem;
+    border-bottom: 1px solid $linha-clara;
+    padding-bottom: 0.4rem;
+  }
+  ul {
+    columns: 2 26rem;
+    column-gap: 2rem;
+    margin-bottom: 0.6rem;
+  }
+  li {
+    break-inside: avoid;
+  }
+}

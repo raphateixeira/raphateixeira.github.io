@@ -1,0 +1,976 @@
+---
+title: "Mapa"
+subtitle: "Tudo o que está no GitHub: o site, os repositórios, as notas e as apresentações"
+page-layout: full
+---
+
+<!-- GERADO por scripts/gerar_mapa.py em 2026-12-09. Não editar à mão: rode o script de novo. -->
+
+::: {.mapa-resumo}
+**40 repositórios** nas contas [raphateixeira](https://github.com/raphateixeira) e
+[linceufpa](https://github.com/linceufpa) (13 privados 🔒, listados sem link) ·
+**21 sites** ·
+**299 páginas**. Atualizado em 09/12/2026.
+:::
+
+Clique no nome de um repositório para ver as páginas do site, agrupadas por pasta.
+<span class='mapa-slide'>slides</span> marca as apresentações. 🔒 é privado e 📦 é arquivado.
+
+| Categoria | Repositórios | Com site | Páginas |
+|---|---:|---:|---:|
+| [Site pessoal (hub)](#site-pessoal-hub) | 1 | 1 | 23 |
+| [Ensino](#ensino) | 1 | 1 | 91 |
+| [Projetos: Laboratório Virtual](#projetos-laborat-rio-virtual) | 1 | 1 | 2 |
+| [Notas de estudo](#notas-de-estudo) | 5 | 5 | 86 |
+| [Pesquisa: controle baseado em dados](#pesquisa-controle-baseado-em-dados) | 5 | 5 | 28 |
+| [Pesquisa: projetos e artigos](#pesquisa-projetos-e-artigos) | 5 | 0 | 0 |
+| [Orientações em andamento ou arquivadas](#orienta-es-em-andamento-ou-arquivadas) | 3 | 1 | 2 |
+| [LINCE: site e bancadas](#lince-site-e-bancadas) | 10 | 4 | 54 |
+| [LINCE: orientações concluídas e pesquisa](#lince-orienta-es-conclu-das-e-pesquisa) | 5 | 3 | 13 |
+| [Administrativo](#administrativo) | 1 | 0 | 0 |
+| [Infraestrutura](#infraestrutura) | 3 | 0 | 0 |
+
+## Site pessoal (hub) {#site-pessoal-hub}
+
+Site do Prof. Raphael Teixeira · [Abrir o site](https://raphateixeira.github.io/) · [Repositório](https://github.com/raphateixeira/raphateixeira.github.io)
+
+- [Página inicial](https://raphateixeira.github.io/index.html)
+- [Documentos](https://raphateixeira.github.io/Documentos/index.html)
+- [Editais](https://raphateixeira.github.io/Editais/index.html)
+- [LINCE](https://raphateixeira.github.io/LINCE/index.html)
+- [Pesquisa](https://raphateixeira.github.io/Pesquisa/index.html)
+- [Prof. Dr. Raphael Teixeira — Perfil](https://raphateixeira.github.io/Perfil/index.html)
+- [Publicações](https://raphateixeira.github.io/Publicacoes/index.html)
+
+<details class='mapa-repo'><summary><strong>Projetos de Iniciação Científica</strong> <span class='mapa-tenue'>· 16 páginas</span></summary>
+
+- [Identificação e Ajuste de Filtro Ativo Sallen-Key](https://raphateixeira.github.io/Projetos/01FiltroSallenKey.html)
+- [Identificação e Controle PID de Sistema Térmico](https://raphateixeira.github.io/Projetos/02SistemaTermico.html)
+- [Controle de Atitude de Drone em Bancada de Testes](https://raphateixeira.github.io/Projetos/03Drone.html)
+- [Controle de Posição em Bancada Ball and Beam](https://raphateixeira.github.io/Projetos/04BallBeam.html)
+- [Controle de Ângulo de Aeropêndulo](https://raphateixeira.github.io/Projetos/06Aeropendulo.html)
+- [Identificação e Controle de Velocidade em Bancada Motor-Gerador](https://raphateixeira.github.io/Projetos/07MotorGerador.html)
+- [Equilíbrio de Robô Pêndulo Invertido sobre Duas Rodas](https://raphateixeira.github.io/Projetos/08RoboPenduloInvertido.html)
+- [Controle de Planta com Resposta Inversa (Sistema de Fase Não Mínima)](https://raphateixeira.github.io/Projetos/09ControleInverso.html)
+- [Estabilização de Pêndulo Invertido sobre Carrinho (Cart-Pole)](https://raphateixeira.github.io/Projetos/10PenduloInvertido.html)
+- [Controle de Ângulo de Disparo em Retificador Controlado a Tiristores](https://raphateixeira.github.io/Projetos/11RetificadorControlado.html)
+- [Projetos de Iniciação Científica](https://raphateixeira.github.io/Projetos/index.html)
+- [Classificação de Imagens de Malária via Redes Neurais Convolucionais](https://raphateixeira.github.io/Projetos/malaria-cnn.html)
+- [Controle Preditivo de Módulos em Conversor Multinível Modular (MMC) Reduzido](https://raphateixeira.github.io/Projetos/mpc-mmc-modular.html)
+- [Otimização de Ganhos PID de Conversor Buck via Algoritmos Genéticos](https://raphateixeira.github.io/Projetos/pid-ga-buck.html)
+- [Regressão Simbólica para Modelagem Não Linear de Conversores CC-CC](https://raphateixeira.github.io/Projetos/regressao-simbolica-conversores.html)
+- [Controle por Modos Deslizantes (Sliding Mode) em Conversor Buck-Boost](https://raphateixeira.github.io/Projetos/smc-buck-boost.html)
+
+</details>
+
+## Ensino {#ensino}
+
+Disciplinas de graduação em Engenharia Elétrica e do PPCA (UFPA, Campus de Tucuruí): notas de aula, listas e projetos. · [Abrir o site](https://raphateixeira.github.io/Ensino/) · [Repositório](https://github.com/raphateixeira/Ensino)
+
+- [Página inicial](https://raphateixeira.github.io/Ensino/index.html)
+
+<details class='mapa-repo'><summary><strong>Álgebra Linear</strong> <span class='mapa-tenue'>· 29 páginas, 28 apresentações</span></summary>
+
+
+**página principal**
+
+- [Álgebra Linear](https://raphateixeira.github.io/Ensino/AlgebraLinear/AlgebraLinear.html)
+
+**Notas**
+
+- [Ensino](https://raphateixeira.github.io/Ensino/AlgebraLinear/Notas/AL00PlanoEnsinoAlgebraLinear.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/AlgebraLinear/Notas/AL01SistemasEquacoes.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/AlgebraLinear/Notas/AL02MatrizesOperacoes.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/AlgebraLinear/Notas/AL03EliminacaoGauss.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/AlgebraLinear/Notas/AL04GaussJordanPosto.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/AlgebraLinear/Notas/AL05MatrizInversa.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/AlgebraLinear/Notas/AL06FatoracaoLU.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/AlgebraLinear/Notas/AL07Determinantes.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/AlgebraLinear/Notas/AL08CramerRevisao.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/AlgebraLinear/Notas/AL09EspacosVetoriais.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/AlgebraLinear/Notas/AL10SubespacosVetoriais.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/AlgebraLinear/Notas/AL11CombinacaoLinearEspacoGerado.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/AlgebraLinear/Notas/AL12DependenciaIndependenciaLinear.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/AlgebraLinear/Notas/AL13BaseDimensao.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/AlgebraLinear/Notas/AL14EspacoLinhaColunaNucleoPosto.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/AlgebraLinear/Notas/AL15CoordenadasMudancaBase.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/AlgebraLinear/Notas/AL16TransformacoesLineares.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/AlgebraLinear/Notas/AL17NucleoImagem.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/AlgebraLinear/Notas/AL18MatrizTransformacaoLinear.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/AlgebraLinear/Notas/AL19ComposicaoInversaMudancaBase.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/AlgebraLinear/Notas/AL20TransformacoesGeometricas.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/AlgebraLinear/Notas/AL21AutovaloresAutovetores.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/AlgebraLinear/Notas/AL22Diagonalizacao.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/AlgebraLinear/Notas/AL23AplicacoesAutovalores.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/AlgebraLinear/Notas/AL24NormaProdutoInterno.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/AlgebraLinear/Notas/AL25BasesOrtonormaisGramSchmidt.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/AlgebraLinear/Notas/AL26SubespacosOrtogonaisMinimosQuadrados.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/AlgebraLinear/Notas/AL27MatrizesSimetricasComplexas.html) <span class='mapa-slide'>slides</span>
+
+</details>
+<details class='mapa-repo'><summary><strong>Aprendizagem de Máquina</strong> <span class='mapa-tenue'>· 4 páginas, 3 apresentações</span></summary>
+
+
+**página principal**
+
+- [Aprendizagem de Máquina](https://raphateixeira.github.io/Ensino/DeepLearning/AprendizagemMaquina.html)
+
+**Notas**
+
+- [Ensino](https://raphateixeira.github.io/Ensino/DeepLearning/Notas/Aula01DeepLearning.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/DeepLearning/Notas/Aula02aProbabilidades.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/DeepLearning/Notas/NotaHaykin01.html) <span class='mapa-slide'>slides</span>
+
+</details>
+<details class='mapa-repo'><summary><strong>Cálculo Numérico</strong> <span class='mapa-tenue'>· 12 páginas</span></summary>
+
+
+**página principal**
+
+- [Cálculo Numérico](https://raphateixeira.github.io/Ensino/MetodosNumericos/CalculoNumerico.html)
+
+**Aulas**
+
+- [Ensino](https://raphateixeira.github.io/Ensino/MetodosNumericos/Aulas/CN00PlanoEnsino.html)
+- [Ensino](https://raphateixeira.github.io/Ensino/MetodosNumericos/Aulas/CN01Erros.html)
+- [Ensino](https://raphateixeira.github.io/Ensino/MetodosNumericos/Aulas/CN02ZerosDeFuncoes.html)
+- [Ensino](https://raphateixeira.github.io/Ensino/MetodosNumericos/Aulas/CN03Interpolacao.html)
+- [Ensino](https://raphateixeira.github.io/Ensino/MetodosNumericos/Aulas/CN04AjusteCurvas.html)
+- [Ensino](https://raphateixeira.github.io/Ensino/MetodosNumericos/Aulas/CN05Integracao.html)
+- [Ensino](https://raphateixeira.github.io/Ensino/MetodosNumericos/Aulas/CN06Diferenciacao.html)
+- [Ensino](https://raphateixeira.github.io/Ensino/MetodosNumericos/Aulas/CN07EDOsEuler.html)
+- [Ensino](https://raphateixeira.github.io/Ensino/MetodosNumericos/Aulas/CN08EDOsSistemas.html)
+- [Ensino](https://raphateixeira.github.io/Ensino/MetodosNumericos/Aulas/CN09OtimizacaoNaoRestrita.html)
+
+**Notas**
+
+- [Representações Numéricas no Computador](https://raphateixeira.github.io/Ensino/MetodosNumericos/Notas/NotaCN01.html)
+
+</details>
+<details class='mapa-repo'><summary><strong>Circuitos Elétricos II</strong> <span class='mapa-tenue'>· 10 páginas, 2 apresentações</span></summary>
+
+
+**página principal**
+
+- [Circuitos Elétricos II](https://raphateixeira.github.io/Ensino/CircuitosCA/CircuitosEletricosII.html)
+
+**Listas**
+
+- [Lista de Exercícios 1](https://raphateixeira.github.io/Ensino/CircuitosCA/Listas/ListaExercicios01.html)
+
+**Notas**
+
+- [Ensino](https://raphateixeira.github.io/Ensino/CircuitosCA/Notas/Aula00PlanoEnsino.html)
+- [Ensino](https://raphateixeira.github.io/Ensino/CircuitosCA/Notas/Aula01Senoides.html)
+- [Ensino](https://raphateixeira.github.io/Ensino/CircuitosCA/Notas/Aula02Impedancia.html)
+- [Ensino](https://raphateixeira.github.io/Ensino/CircuitosCA/Notas/Aula03LeisCircuitais.html)
+- [Ensino](https://raphateixeira.github.io/Ensino/CircuitosCA/Notas/Aula04Teoremas.html)
+- [Ensino](https://raphateixeira.github.io/Ensino/CircuitosCA/Notas/Aula05Potencia.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/CircuitosCA/Notas/Aula06Trifasico.html)
+- [Ensino](https://raphateixeira.github.io/Ensino/CircuitosCA/Notas/Aula07CorrecaoFatorPotencia.html) <span class='mapa-slide'>slides</span>
+
+</details>
+<details class='mapa-repo'><summary><strong>Sistemas de Controle I</strong> <span class='mapa-tenue'>· 19 páginas, 5 apresentações</span></summary>
+
+
+**página principal**
+
+- [Sistemas de Controle I](https://raphateixeira.github.io/Ensino/ControleClassico/SistemasControleI.html)
+
+**Aulas**
+
+- [Ensino](https://raphateixeira.github.io/Ensino/ControleClassico/Aulas/Aula00PlanoEnsino.html)
+- [Ensino](https://raphateixeira.github.io/Ensino/ControleClassico/Aulas/Aula01Introducao.html)
+- [Ensino](https://raphateixeira.github.io/Ensino/ControleClassico/Aulas/Aula02ModelagemFT.html)
+- [Ensino](https://raphateixeira.github.io/Ensino/ControleClassico/Aulas/Aula03PrimeiraOrdem.html)
+- [Ensino](https://raphateixeira.github.io/Ensino/ControleClassico/Aulas/Aula04SegundaOrdem.html)
+- [Ensino](https://raphateixeira.github.io/Ensino/ControleClassico/Aulas/Aula05ExerciciosPrimeiraSegundaOrdem.html)
+- [Ensino](https://raphateixeira.github.io/Ensino/ControleClassico/Aulas/Aula06ErroRegimePermanente.html)
+- [Ensino](https://raphateixeira.github.io/Ensino/ControleClassico/Aulas/Aula07Estabilidade.html)
+- [Ensino](https://raphateixeira.github.io/Ensino/ControleClassico/Aulas/Aula08Ex01PrimeiraOrdem.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/ControleClassico/Aulas/Aula08Ex02DuploIntegrador.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/ControleClassico/Aulas/Aula08Ex03MotorCC.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/ControleClassico/Aulas/Aula08Ex04ServoPosicao.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/ControleClassico/Aulas/Aula08LGR.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/ControleClassico/Aulas/Aula09RespostaFrequencia.html)
+- [Ensino](https://raphateixeira.github.io/Ensino/ControleClassico/Aulas/Aula10PID.html)
+- [Guia de Estudos: Livros](https://raphateixeira.github.io/Ensino/ControleClassico/Aulas/GuiaBibliografico.html)
+
+**Exercicios**
+
+- [Lista 1 — Modelagem e Resposta de 1ª e 2ª Ordem](https://raphateixeira.github.io/Ensino/ControleClassico/Exercicios/Lista01ModelagemPrimeiraSegundaOrdem.html)
+
+**Projeto**
+
+- [Ensino](https://raphateixeira.github.io/Ensino/ControleClassico/Projeto/CatalogoModulos.html)
+
+</details>
+<details class='mapa-repo'><summary><strong>Sistemas de Controle II</strong> <span class='mapa-tenue'>· 10 páginas</span></summary>
+
+
+**página principal**
+
+- [Sistemas de Controle II](https://raphateixeira.github.io/Ensino/ControleEstados/SistemasControleII.html)
+
+**Notas**
+
+- [Ensino](https://raphateixeira.github.io/Ensino/ControleEstados/Notas/AtividadeAvaliativaComputacional.html)
+- [Ensino](https://raphateixeira.github.io/Ensino/ControleEstados/Notas/SS00PlanoEnsino.html)
+- [Ensino](https://raphateixeira.github.io/Ensino/ControleEstados/Notas/SS01Modelagem.html)
+- [Ensino](https://raphateixeira.github.io/Ensino/ControleEstados/Notas/SS02ConversaoRepresentacoes.html)
+- [Ensino](https://raphateixeira.github.io/Ensino/ControleEstados/Notas/SS03FormasCanonicas.html)
+- [Ensino](https://raphateixeira.github.io/Ensino/ControleEstados/Notas/SS04SimulacaoMatlab.html)
+- [Ensino](https://raphateixeira.github.io/Ensino/ControleEstados/Notas/SS05ControleAlocacao.html)
+- [Ensino](https://raphateixeira.github.io/Ensino/ControleEstados/Notas/SS06ControleServosistema.html)
+- [Ensino](https://raphateixeira.github.io/Ensino/ControleEstados/Notas/SS07ControleServosistemasIntegrador.html)
+
+</details>
+<details class='mapa-repo'><summary><strong>Tópicos Especiais em Controle</strong> <span class='mapa-tenue'>· 6 páginas, 5 apresentações</span></summary>
+
+
+**página principal**
+
+- [Tópicos Especiais em Controle](https://raphateixeira.github.io/Ensino/TopEspControle/TopicosEspeciaisControle.html)
+
+**Aulas**
+
+- [Ensino](https://raphateixeira.github.io/Ensino/TopEspControle/Aulas/Aula00PlanoEnsino.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/TopEspControle/Aulas/Aula01Identificacao-v2.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/TopEspControle/Aulas/Aula01Identificacao.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/TopEspControle/Aulas/Aula02ControleDigital.html) <span class='mapa-slide'>slides</span>
+- [Ensino](https://raphateixeira.github.io/Ensino/TopEspControle/Aulas/Aula04ControlePreditivo.html) <span class='mapa-slide'>slides</span>
+
+</details>
+
+## Projetos: Laboratório Virtual {#projetos-laborat-rio-virtual}
+
+<details class='mapa-repo'><summary><strong>LabVirtual</strong> <span class='mapa-tenue'>· raphateixeira · 2 páginas · 2026-10-24</span></summary>
+
+Laboratório virtual de sistemas dinâmicos e controle: simulações interativas (pêndulo, maglev, aeropêndulo, motor CC, drone) para a FEE/UFPA-Tucuruí.<br>[Abrir o site](https://raphateixeira.github.io/LabVirtual/) · [Repositório](https://github.com/raphateixeira/LabVirtual)
+
+
+**página principal**
+
+- [Laboratório Virtual](https://raphateixeira.github.io/LabVirtual/index.html)
+
+**simulacao_modelagem_aeropendulo**
+
+- [Modelagem e Simulação do Aeropêndulo](https://raphateixeira.github.io/LabVirtual/simulacao_modelagem_aeropendulo/Modelagem_matematica_do_aeropendulo.html)
+
+</details>
+
+
+## Notas de estudo {#notas-de-estudo}
+
+### Notas
+
+Anotações de livros e artigos para ensino e pesquisa. · [Abrir o site](https://raphateixeira.github.io/Notas/) · [Repositório](https://github.com/raphateixeira/Notas)
+
+- [Página inicial](https://raphateixeira.github.io/Notas/index.html)
+- [Coleção Manim](https://raphateixeira.github.io/Notas/manim/index.html)
+
+<details class='mapa-repo'><summary><strong>Coleção TikZ</strong> <span class='mapa-tenue'>· 11 páginas</span></summary>
+
+
+**página principal**
+
+- [Coleção TikZ](https://raphateixeira.github.io/Notas/tikz/index.html)
+
+**categorias**
+
+- [Álgebra Linear](https://raphateixeira.github.io/Notas/tikz/categorias/algebra-linear.html)
+- [Aprendizagem de Máquina](https://raphateixeira.github.io/Notas/tikz/categorias/aprendizagem-de-maquina.html)
+- [Circuitos CA](https://raphateixeira.github.io/Notas/tikz/categorias/circuitos-ca.html)
+- [Controle Clássico](https://raphateixeira.github.io/Notas/tikz/categorias/controle-classico.html)
+- [Controle Digital](https://raphateixeira.github.io/Notas/tikz/categorias/controle-digital.html)
+- [Controle por Espaço de Estados](https://raphateixeira.github.io/Notas/tikz/categorias/controle-estados.html)
+- [Eletronica Potencia](https://raphateixeira.github.io/Notas/tikz/categorias/eletronica-potencia.html)
+- [Identificação de Sistemas](https://raphateixeira.github.io/Notas/tikz/categorias/identificacao.html)
+- [Métodos Numéricos](https://raphateixeira.github.io/Notas/tikz/categorias/metodos-numericos.html)
+- [MPC / DMC](https://raphateixeira.github.io/Notas/tikz/categorias/mpc-dmc.html)
+
+</details>
+<details class='mapa-repo'><summary><strong>Fundamentos</strong> <span class='mapa-tenue'>· 7 páginas, 5 apresentações</span></summary>
+
+
+**controle-baseado-dados**
+
+- [Notas](https://raphateixeira.github.io/Notas/fundamentos/controle-baseado-dados/CBD01.html) <span class='mapa-slide'>slides</span>
+- [Notas](https://raphateixeira.github.io/Notas/fundamentos/controle-baseado-dados/CBD02.html) <span class='mapa-slide'>slides</span>
+- [Controle Baseado em Dados](https://raphateixeira.github.io/Notas/fundamentos/controle-baseado-dados/index.html)
+
+**conversores-energia**
+
+- [Notas](https://raphateixeira.github.io/Notas/fundamentos/conversores-energia/Cap01Introducao.html) <span class='mapa-slide'>slides</span>
+- [Notas](https://raphateixeira.github.io/Notas/fundamentos/conversores-energia/Cap05ConversoresCCCC.html) <span class='mapa-slide'>slides</span>
+- [Notas](https://raphateixeira.github.io/Notas/fundamentos/conversores-energia/Cap06Inversores.html) <span class='mapa-slide'>slides</span>
+- [Conversores de Energia](https://raphateixeira.github.io/Notas/fundamentos/conversores-energia/index.html)
+
+</details>
+<details class='mapa-repo'><summary><strong>Leituras</strong> <span class='mapa-tenue'>· 30 páginas, 16 apresentações</span></summary>
+
+
+**bishop-deep-learning**
+
+- [Notas](https://raphateixeira.github.io/Notas/leituras/bishop-deep-learning/BDL01Exemplo.html) <span class='mapa-slide'>slides</span>
+- [Redes Neurais como Aproximadores Universais de Função](https://raphateixeira.github.io/Notas/leituras/bishop-deep-learning/RedesNeuraisAproximador.html)
+- [Deep Learning: Foundations and Concepts](https://raphateixeira.github.io/Notas/leituras/bishop-deep-learning/index.html)
+
+**brunton-kutz-data-driven**
+
+- [Notas](https://raphateixeira.github.io/Notas/leituras/brunton-kutz-data-driven/01-SVDAproximacaoMatrizes.html) <span class='mapa-slide'>slides</span>
+- [Notas](https://raphateixeira.github.io/Notas/leituras/brunton-kutz-data-driven/17-TeoriaOperadorKoopman.html) <span class='mapa-slide'>slides</span>
+- [Data-Driven Science and Engineering: Machine Learning, Dynamical Systems, and Control](https://raphateixeira.github.io/Notas/leituras/brunton-kutz-data-driven/index.html)
+
+**brunton-otimizacao**
+
+- [Notas](https://raphateixeira.github.io/Notas/leituras/brunton-otimizacao/01-OptimizationBootcamp.html) <span class='mapa-slide'>slides</span>
+- [Optimization: A Bootcamp for Machine Learning, Inverse Problems, and Control](https://raphateixeira.github.io/Notas/leituras/brunton-otimizacao/index.html)
+
+**chan-probabilidade**
+
+- [Notas](https://raphateixeira.github.io/Notas/leituras/chan-probabilidade/Cap01MathBack.html) <span class='mapa-slide'>slides</span>
+- [Notas](https://raphateixeira.github.io/Notas/leituras/chan-probabilidade/Cap02Probabilidades01.html) <span class='mapa-slide'>slides</span>
+- [Introduction to Probability for Data Science](https://raphateixeira.github.io/Notas/leituras/chan-probabilidade/index.html)
+
+**hasan-advanced-control-power-converters**
+
+- [Notas](https://raphateixeira.github.io/Notas/leituras/hasan-advanced-control-power-converters/ACPC01Exemplo.html) <span class='mapa-slide'>slides</span>
+- [Advanced Control of Power Converters: Techniques and Matlab/Simulink Implementation](https://raphateixeira.github.io/Notas/leituras/hasan-advanced-control-power-converters/index.html)
+
+**landau-zito-digital-control**
+
+- [Notas](https://raphateixeira.github.io/Notas/leituras/landau-zito-digital-control/04-ControleComputadorDiscretizacao.html) <span class='mapa-slide'>slides</span>
+- [Digital Control Systems: Design, Identification and Implementation](https://raphateixeira.github.io/Notas/leituras/landau-zito-digital-control/index.html)
+
+**larson-calculo-multivariavel**
+
+- [Notas](https://raphateixeira.github.io/Notas/leituras/larson-calculo-multivariavel/01-vetores-no-plano.html) <span class='mapa-slide'>slides</span>
+- [Notas](https://raphateixeira.github.io/Notas/leituras/larson-calculo-multivariavel/02-vetores-no-espaco.html) <span class='mapa-slide'>slides</span>
+- [Multivariable Calculus](https://raphateixeira.github.io/Notas/leituras/larson-calculo-multivariavel/index.html)
+
+**ljung-system-identification**
+
+- [Notas](https://raphateixeira.github.io/Notas/leituras/ljung-system-identification/01-SistemasDinamicosModelos.html) <span class='mapa-slide'>slides</span>
+- [System Identification: Theory for the User](https://raphateixeira.github.io/Notas/leituras/ljung-system-identification/index.html)
+
+**markovsky-low-rank-approximation**
+
+- [Notas](https://raphateixeira.github.io/Notas/leituras/markovsky-low-rank-approximation/01-ParadigmasAjusteReta.html) <span class='mapa-slide'>slides</span>
+- [Low-Rank Approximation: Algorithms, Implementation, Applications](https://raphateixeira.github.io/Notas/leituras/markovsky-low-rank-approximation/index.html)
+
+**pillonetto-regularized-system-identification**
+
+- [Notas](https://raphateixeira.github.io/Notas/leituras/pillonetto-regularized-system-identification/RSI01Exemplo.html) <span class='mapa-slide'>slides</span>
+- [Regularized System Identification: Learning Dynamic Models from Data](https://raphateixeira.github.io/Notas/leituras/pillonetto-regularized-system-identification/index.html)
+
+**strang-linear-algebra**
+
+- [Notas](https://raphateixeira.github.io/Notas/leituras/strang-linear-algebra/SLA01Exemplo.html) <span class='mapa-slide'>slides</span>
+- [Linear Algebra and Learning from Data](https://raphateixeira.github.io/Notas/leituras/strang-linear-algebra/index.html)
+
+**ventura-geometria-diferencial**
+
+- [Notas](https://raphateixeira.github.io/Notas/leituras/ventura-geometria-diferencial/01-curvas-diferenciaveis.html) <span class='mapa-slide'>slides</span>
+- [Differential Geometry](https://raphateixeira.github.io/Notas/leituras/ventura-geometria-diferencial/index.html)
+
+**waarde-data-based-linear-systems**
+
+- [Notas](https://raphateixeira.github.io/Notas/leituras/waarde-data-based-linear-systems/DBL01Exemplo.html) <span class='mapa-slide'>slides</span>
+- [Data-based Linear Systems and Control Theory](https://raphateixeira.github.io/Notas/leituras/waarde-data-based-linear-systems/index.html)
+
+</details>
+<details class='mapa-repo'><summary><strong>Notas de Estudo</strong> <span class='mapa-tenue'>· 13 páginas</span></summary>
+
+
+**página principal**
+
+- [Recomendações](https://raphateixeira.github.io/Notas/programacao/Recomendacoes.html)
+- [Notas de Estudo](https://raphateixeira.github.io/Notas/programacao/index.html)
+- [Progresso](https://raphateixeira.github.io/Notas/programacao/progresso.html)
+
+**avulsas**
+
+- [Avulsas](https://raphateixeira.github.io/Notas/programacao/avulsas/index.html)
+
+**julia**
+
+- [Título da nota](https://raphateixeira.github.io/Notas/programacao/julia/01-exemplo.html)
+- [juliacode01](https://raphateixeira.github.io/Notas/programacao/julia/JuliaCode01.html)
+- [Julia](https://raphateixeira.github.io/Notas/programacao/julia/index.html)
+
+**matlab**
+
+- [Título da nota](https://raphateixeira.github.io/Notas/programacao/matlab/01-exemplo.html)
+- [MATLAB](https://raphateixeira.github.io/Notas/programacao/matlab/index.html)
+
+**python**
+
+- [Título da nota](https://raphateixeira.github.io/Notas/programacao/python/01-exemplo.html)
+- [Python](https://raphateixeira.github.io/Notas/programacao/python/index.html)
+
+**r**
+
+- [Título da nota](https://raphateixeira.github.io/Notas/programacao/r/01-exemplo.html)
+- [R](https://raphateixeira.github.io/Notas/programacao/r/index.html)
+
+</details>
+<details class='mapa-repo'><summary><strong>Topicos controle</strong> <span class='mapa-tenue'>· 3 páginas</span></summary>
+
+
+**Apresentacao**
+
+- [Notas](https://raphateixeira.github.io/Notas/topicos-controle/Apresentacao/Classificacao.html)
+
+**NotasRapidas**
+
+- [Sintonia de PID via Lugar Geométrico das Raízes (LGR)](https://raphateixeira.github.io/Notas/topicos-controle/NotasRapidas/01-PID-LGR.html)
+- [Sintonia de PID via Resposta em Frequência (Bode)](https://raphateixeira.github.io/Notas/topicos-controle/NotasRapidas/02-PID-Bode.html)
+
+</details>
+
+### Outros repositórios desta categoria
+
+<details class='mapa-repo'><summary><strong>IdentificacaoSistemas</strong> <span class='mapa-tenue'>· raphateixeira · 6 páginas · 2026-12-09</span></summary>
+
+Identificação de sistemas: mínimos quadrados, PRBS, ARX, OE e LIT — notas de estudo (Quarto)<br>[Abrir o site](https://raphateixeira.github.io/IdentificacaoSistemas/) · [Repositório](https://github.com/raphateixeira/IdentificacaoSistemas)
+
+
+**página principal**
+
+- [Identificação de Sistemas](https://raphateixeira.github.io/IdentificacaoSistemas/index.html)
+
+**Notas**
+
+- [Identificação de Sistemas](https://raphateixeira.github.io/IdentificacaoSistemas/Notas/Ident01AjusteReta.html)
+- [Identificação de Sistemas](https://raphateixeira.github.io/IdentificacaoSistemas/Notas/Ident02SimulacaoPRBS.html)
+- [Identificação de Sistemas](https://raphateixeira.github.io/IdentificacaoSistemas/Notas/Ident03ARXMinimosQuadrados.html)
+- [Identificação de um Modelo LIT](https://raphateixeira.github.io/IdentificacaoSistemas/Notas/Ident04IdentificacaoLIT.html)
+- [Identificação de Sistemas](https://raphateixeira.github.io/IdentificacaoSistemas/Notas/Ident05ModeloOE.html)
+
+</details>
+
+
+<details class='mapa-repo'><summary><strong>RespostaFrequencia</strong> <span class='mapa-tenue'>· raphateixeira · 7 páginas, 6 apresentações · 2026-12-09</span></summary>
+
+Resposta em frequência: Bode, Nyquist, Nichols, margens e sensibilidade — notas de estudo (Quarto)<br>[Abrir o site](https://raphateixeira.github.io/RespostaFrequencia/) · [Repositório](https://github.com/raphateixeira/RespostaFrequencia)
+
+
+**página principal**
+
+- [Resposta em Frequência](https://raphateixeira.github.io/RespostaFrequencia/index.html)
+
+**Notas**
+
+- [Resposta em Frequência](https://raphateixeira.github.io/RespostaFrequencia/Notas/RF01SenoideEntraSenoideSai.html) <span class='mapa-slide'>slides</span>
+- [Resposta em Frequência](https://raphateixeira.github.io/RespostaFrequencia/Notas/RF02BodeAssintotico.html) <span class='mapa-slide'>slides</span>
+- [Resposta em Frequência](https://raphateixeira.github.io/RespostaFrequencia/Notas/RF03TresRetratos.html) <span class='mapa-slide'>slides</span>
+- [Resposta em Frequência](https://raphateixeira.github.io/RespostaFrequencia/Notas/RF04CriterioNyquist.html) <span class='mapa-slide'>slides</span>
+- [Resposta em Frequência](https://raphateixeira.github.io/RespostaFrequencia/Notas/RF05Margens.html) <span class='mapa-slide'>slides</span>
+- [Resposta em Frequência](https://raphateixeira.github.io/RespostaFrequencia/Notas/RF06SensibilidadeST.html) <span class='mapa-slide'>slides</span>
+
+</details>
+
+
+<details class='mapa-repo'><summary><strong>ControleDigital</strong> <span class='mapa-tenue'>· raphateixeira · 5 páginas, 1 apresentação · 2026-12-09</span></summary>
+
+Controle digital: transformada Z, equivalentes discretos e projeto de controladores digitais — notas de estudo (Quarto)<br>[Abrir o site](https://raphateixeira.github.io/ControleDigital/) · [Repositório](https://github.com/raphateixeira/ControleDigital)
+
+
+**página principal**
+
+- [Controle Digital](https://raphateixeira.github.io/ControleDigital/index.html)
+
+**Notas**
+
+- [Controle Digital](https://raphateixeira.github.io/ControleDigital/Notas/CD01TransformadaZ.html)
+- [Controle Digital](https://raphateixeira.github.io/ControleDigital/Notas/CD02Discretizacao.html)
+- [Controle Digital](https://raphateixeira.github.io/ControleDigital/Notas/CD03ProjetoControle.html)
+- [Controle Digital](https://raphateixeira.github.io/ControleDigital/Notas/CD04ProjetoDireto.html) <span class='mapa-slide'>slides</span>
+
+</details>
+
+
+<details class='mapa-repo'><summary><strong>ControleMPC</strong> <span class='mapa-tenue'>· raphateixeira · 2 páginas · 2026-12-09</span></summary>
+
+Controle preditivo (MPC): formulação de horizonte finito e simulação em Python — notas de estudo (Quarto)<br>[Abrir o site](https://raphateixeira.github.io/ControleMPC/) · [Repositório](https://github.com/raphateixeira/ControleMPC)
+
+
+**página principal**
+
+- [Controle Preditivo (MPC)](https://raphateixeira.github.io/ControleMPC/index.html)
+
+**Notas**
+
+- [Controle Preditivo (MPC) de um Sistema Massa-Mola-Amortecedor](https://raphateixeira.github.io/ControleMPC/Notas/MPCMassaMolaAmortecedor.html)
+
+</details>
+
+
+## Pesquisa: controle baseado em dados {#pesquisa-controle-baseado-em-dados}
+
+<details class='mapa-repo'><summary><strong>DeePC</strong> <span class='mapa-tenue'>· raphateixeira · 13 páginas, 12 apresentações · 2026-12-07</span></summary>
+
+DeePC — controle preditivo direto dos dados: fundamentos, exemplos e aplicação ao inversor trifásico<br>[Abrir o site](https://raphateixeira.github.io/DeePC/) · [Repositório](https://github.com/raphateixeira/DeePC)
+
+
+**página principal**
+
+- [DeePC](https://raphateixeira.github.io/DeePC/index.html)
+
+**Fundamentos**
+
+- [DeePC](https://raphateixeira.github.io/DeePC/Fundamentos/01PorQueDados.html) <span class='mapa-slide'>slides</span>
+- [DeePC](https://raphateixeira.github.io/DeePC/Fundamentos/02TrajetoriasHankel.html) <span class='mapa-slide'>slides</span>
+- [DeePC](https://raphateixeira.github.io/DeePC/Fundamentos/03ExcitacaoWillems.html) <span class='mapa-slide'>slides</span>
+- [DeePC](https://raphateixeira.github.io/DeePC/Fundamentos/04PreverDados.html) <span class='mapa-slide'>slides</span>
+- [DeePC](https://raphateixeira.github.io/DeePC/Fundamentos/05PreditorControle.html) <span class='mapa-slide'>slides</span>
+- [DeePC](https://raphateixeira.github.io/DeePC/Fundamentos/06DadosRuido.html) <span class='mapa-slide'>slides</span>
+- [DeePC](https://raphateixeira.github.io/DeePC/Fundamentos/07CustoTempoReal.html) <span class='mapa-slide'>slides</span>
+
+**InversorTrifasico**
+
+- [DeePC](https://raphateixeira.github.io/DeePC/InversorTrifasico/08BancadaDados.html) <span class='mapa-slide'>slides</span>
+- [DeePC](https://raphateixeira.github.io/DeePC/InversorTrifasico/09ControleSimulacao.html) <span class='mapa-slide'>slides</span>
+- [DeePC](https://raphateixeira.github.io/DeePC/InversorTrifasico/10Robustez.html) <span class='mapa-slide'>slides</span>
+- [DeePC](https://raphateixeira.github.io/DeePC/InversorTrifasico/11SimulacaoPlaca.html) <span class='mapa-slide'>slides</span>
+
+**Palestra**
+
+- [DeePC](https://raphateixeira.github.io/DeePC/Palestra/ArtigoCompleto.html) <span class='mapa-slide'>slides</span>
+
+</details>
+
+
+<details class='mapa-repo'><summary><strong>Koopman</strong> <span class='mapa-tenue'>· raphateixeira · 4 páginas, 2 apresentações · 2026-12-09</span></summary>
+
+Operador de Koopman: linearização global de sistemas não lineares e Koopman-MPC (notas e apresentações)<br>[Abrir o site](https://raphateixeira.github.io/Koopman/) · [Repositório](https://github.com/raphateixeira/Koopman)
+
+
+**página principal**
+
+- [Koopman](https://raphateixeira.github.io/Koopman/index.html)
+
+**Notas**
+
+- [Koopman](https://raphateixeira.github.io/Koopman/Notas/Koopman01Introducao.html) <span class='mapa-slide'>slides</span>
+- [Koopman](https://raphateixeira.github.io/Koopman/Notas/Koopman02KoopmanMPC.html) <span class='mapa-slide'>slides</span>
+- [Operador de Koopman](https://raphateixeira.github.io/Koopman/Notas/KoopmanNota.html)
+
+</details>
+
+
+<details class='mapa-repo'><summary><strong>DMD-EDMD</strong> <span class='mapa-tenue'>· raphateixeira · 3 páginas, 2 apresentações · 2026-12-08</span></summary>
+
+Decomposição em modos dinâmicos (DMD) e EDMD: algoritmos e prática (notas, apresentações e códigos)<br>[Abrir o site](https://raphateixeira.github.io/DMD-EDMD/) · [Repositório](https://github.com/raphateixeira/DMD-EDMD)
+
+
+**página principal**
+
+- [DMD e EDMD](https://raphateixeira.github.io/DMD-EDMD/index.html)
+
+**Notas**
+
+- [DMD e EDMD](https://raphateixeira.github.io/DMD-EDMD/Notas/DMD01Algoritmo.html) <span class='mapa-slide'>slides</span>
+- [DMD e EDMD](https://raphateixeira.github.io/DMD-EDMD/Notas/DMD02EDMDPratica.html) <span class='mapa-slide'>slides</span>
+
+</details>
+
+
+<details class='mapa-repo'><summary><strong>SINDy</strong> <span class='mapa-tenue'>· raphateixeira · 4 páginas, 2 apresentações · 2026-12-09</span></summary>
+
+Identificação esparsa de dinâmicas não lineares (SINDy): formulação, STLSQ e prática<br>[Abrir o site](https://raphateixeira.github.io/SINDy/) · [Repositório](https://github.com/raphateixeira/SINDy)
+
+
+**página principal**
+
+- [SINDy](https://raphateixeira.github.io/SINDy/index.html)
+
+**Notas**
+
+- [SINDy](https://raphateixeira.github.io/SINDy/Notas/SINDy01Introducao.html) <span class='mapa-slide'>slides</span>
+- [SINDy](https://raphateixeira.github.io/SINDy/Notas/SINDy02STLSQPratica.html) <span class='mapa-slide'>slides</span>
+- [SINDy](https://raphateixeira.github.io/SINDy/Notas/SINDyNota.html)
+
+</details>
+
+
+<details class='mapa-repo'><summary><strong>RL</strong> <span class='mapa-tenue'>· raphateixeira · 4 páginas, 2 apresentações · 2026-12-08</span></summary>
+
+Aprendizagem por reforço para controle: MDPs, Bellman, Q-learning × LQR<br>[Abrir o site](https://raphateixeira.github.io/RL/) · [Repositório](https://github.com/raphateixeira/RL)
+
+
+**página principal**
+
+- [Aprendizagem por Reforço](https://raphateixeira.github.io/RL/index.html)
+
+**Notas**
+
+- [Aprendizagem por Reforço](https://raphateixeira.github.io/RL/Notas/RL01Introducao.html) <span class='mapa-slide'>slides</span>
+- [Aprendizagem por Reforço](https://raphateixeira.github.io/RL/Notas/RL02QLearningControle.html) <span class='mapa-slide'>slides</span>
+- [Aprendizagem por Reforço](https://raphateixeira.github.io/RL/Notas/RLNota.html)
+
+</details>
+
+
+## Pesquisa: projetos e artigos {#pesquisa-projetos-e-artigos}
+
+- **ControleBoost** 🔒 <span class='mapa-tenue'>· raphateixeira · privado (sem acesso público) · 2026-12-09</span>
+
+- **deepc-rst-boost** 🔒 <span class='mapa-tenue'>· raphateixeira · privado (sem acesso público) · 2026-12-09</span>
+
+- **dBloco** 🔒 <span class='mapa-tenue'>· raphateixeira · privado (sem acesso público) · 2026-12-08</span>
+
+- **Artigos2027** 🔒 <span class='mapa-tenue'>· raphateixeira · privado (sem acesso público) · 2026-12-09</span>
+
+- **BolsaProdutividade** 🔒 <span class='mapa-tenue'>· raphateixeira · privado (sem acesso público) · 2026-12-07</span>
+
+## Orientações em andamento ou arquivadas {#orienta-es-em-andamento-ou-arquivadas}
+
+- **MScOseias** 🔒 <span class='mapa-tenue'>· raphateixeira · privado (sem acesso público) · 2026-12-09</span>
+
+- **TCCTermovisao** 🔒 <span class='mapa-tenue'>· raphateixeira · privado (sem acesso público) · 2026-12-07</span>
+
+<details class='mapa-repo'><summary><strong>Projeto-Aeropendulo</strong> 📦 <span class='mapa-tenue'>· raphateixeira · 2 páginas · 2026-10-24</span></summary>
+
+Identificação de um modelo linear do aeropêndulo a partir de dados de entrada e saída com excitação PRBS (mínimos quadrados, ARX).<br>[Abrir o site](https://raphateixeira.github.io/Projeto-Aeropendulo/) · [Repositório](https://github.com/raphateixeira/Projeto-Aeropendulo)
+
+- [Identificação](https://raphateixeira.github.io/Projeto-Aeropendulo/Identificacao.html)
+- [Projeto Aeropêndulo](https://raphateixeira.github.io/Projeto-Aeropendulo/index.html)
+
+</details>
+
+
+## LINCE: site e bancadas {#lince-site-e-bancadas}
+
+<details class='mapa-repo'><summary><strong>linceufpa.github.io</strong> <span class='mapa-tenue'>· linceufpa · 6 páginas, 1 apresentação · 2026-12-07</span></summary>
+
+Site do LINCE-UFPA no GitHub<br>[Abrir o site](https://linceufpa.github.io/) · [Repositório](https://github.com/linceufpa/linceufpa.github.io)
+
+
+**página principal**
+
+- [Laboratório de Inteligência, Controle e Eletrônica · UFPA Tucuruí](https://linceufpa.github.io/index.html)
+
+**Grupo**
+
+- [Grupo de Pesquisa](https://linceufpa.github.io/Grupo/index.html)
+
+**Pesquisadores**
+
+- [Pesquisadores](https://linceufpa.github.io/Pesquisadores/index.html)
+
+**Projetos**
+
+- [Projetos](https://linceufpa.github.io/Projetos/index.html)
+
+**Projetos/MicroRede**
+
+- [LINCE](https://linceufpa.github.io/Projetos/MicroRede/apresentacao.html) <span class='mapa-slide'>slides</span>
+
+**Publicacoes**
+
+- [Publicações](https://linceufpa.github.io/Publicacoes/index.html)
+
+</details>
+
+
+<details class='mapa-repo'><summary><strong>InversorTrifasico</strong> <span class='mapa-tenue'>· linceufpa · 21 páginas · 2026-12-07</span></summary>
+
+Modelagem, identificação e controle de conversores de potência (Buck, inversor trifásico com carga RL e conectado à rede, microrredes): simulação MATLAB/Simulink, firmware C2000 (LAUNCHXL-F28379D) e ensaios. UFPA.<br>[Abrir o site](https://linceufpa.github.io/InversorTrifasico/) · [Repositório](https://github.com/linceufpa/InversorTrifasico)
+
+
+**página principal**
+
+- [Inversor Trifásico](https://linceufpa.github.io/InversorTrifasico/index.html)
+
+**InversorTrifasico/00Bancada/apresentacoes/BancadaInversor**
+
+- [Inversor Trifásico](https://linceufpa.github.io/InversorTrifasico/InversorTrifasico/00Bancada/apresentacoes/BancadaInversor/index.html)
+
+**InversorTrifasico/01MalhaAberta/apresentacoes/CodigoMalhaAberta**
+
+- [Inversor Trifásico](https://linceufpa.github.io/InversorTrifasico/InversorTrifasico/01MalhaAberta/apresentacoes/CodigoMalhaAberta/index.html)
+
+**InversorTrifasico/01MalhaAberta/apresentacoes/EnsaioMalhaAberta**
+
+- [Inversor Trifásico](https://linceufpa.github.io/InversorTrifasico/InversorTrifasico/01MalhaAberta/apresentacoes/EnsaioMalhaAberta/index.html)
+
+**InversorTrifasico/01MalhaAberta/apresentacoes/RoteiroMalhaAberta**
+
+- [Inversor Trifásico](https://linceufpa.github.io/InversorTrifasico/InversorTrifasico/01MalhaAberta/apresentacoes/RoteiroMalhaAberta/index.html)
+
+**InversorTrifasico/02IdentificacaoARX/apresentacoes/IdentificacaoARXDados**
+
+- [Inversor Trifásico](https://linceufpa.github.io/InversorTrifasico/InversorTrifasico/02IdentificacaoARX/apresentacoes/IdentificacaoARXDados/index.html)
+
+**InversorTrifasico/02IdentificacaoARX/apresentacoes/IdentificacaoARXSimulacao**
+
+- [Inversor Trifásico](https://linceufpa.github.io/InversorTrifasico/InversorTrifasico/02IdentificacaoARX/apresentacoes/IdentificacaoARXSimulacao/index.html)
+
+**InversorTrifasico/03ControlePI/apresentacoes/ControlePIDados**
+
+- [Inversor Trifásico](https://linceufpa.github.io/InversorTrifasico/InversorTrifasico/03ControlePI/apresentacoes/ControlePIDados/index.html)
+
+**InversorTrifasico/04ControleFCS/apresentacoes/ControleFCS**
+
+- [Inversor Trifásico](https://linceufpa.github.io/InversorTrifasico/InversorTrifasico/04ControleFCS/apresentacoes/ControleFCS/index.html)
+
+**InversorTrifasico/05FCSAdaptativoRLS/apresentacoes/ControleFCSRLS**
+
+- [Inversor Trifásico](https://linceufpa.github.io/InversorTrifasico/InversorTrifasico/05FCSAdaptativoRLS/apresentacoes/ControleFCSRLS/index.html)
+
+**InversorTrifasico/06ControleKoopman/apresentacoes/ControleKoopman**
+
+- [Inversor Trifásico](https://linceufpa.github.io/InversorTrifasico/InversorTrifasico/06ControleKoopman/apresentacoes/ControleKoopman/index.html)
+
+**InversorTrifasico/PlanoIC03**
+
+- [Plano de Trabalho de Iniciação Científica](https://linceufpa.github.io/InversorTrifasico/InversorTrifasico/PlanoIC03/PlanoIC03.html)
+
+**InversorTrifasico/SimulacoesMatlab/VSI01MalhaAberta**
+
+- [VSI01 — Malha aberta](https://linceufpa.github.io/InversorTrifasico/InversorTrifasico/SimulacoesMatlab/VSI01MalhaAberta/index.html)
+
+**InversorTrifasico/SimulacoesMatlab/VSI02IdentificacaoARX**
+
+- [VSI02 — Identificação ARX (RLS)](https://linceufpa.github.io/InversorTrifasico/InversorTrifasico/SimulacoesMatlab/VSI02IdentificacaoARX/index.html)
+
+**InversorTrifasico/SimulacoesMatlab/VSI03ControleCorrentePI**
+
+- [VSI03 — Controle de corrente PI](https://linceufpa.github.io/InversorTrifasico/InversorTrifasico/SimulacoesMatlab/VSI03ControleCorrentePI/index.html)
+
+**InversorTrifasico/SimulacoesMatlab/VSI04ControleCorrenteMPC**
+
+- [VSI04 — Controle de corrente MPC](https://linceufpa.github.io/InversorTrifasico/InversorTrifasico/SimulacoesMatlab/VSI04ControleCorrenteMPC/index.html)
+
+**InversorTrifasico/SimulacoesMatlab/VSI05ControlePotenciaPI**
+
+- [VSI05 — Controle de potência PI](https://linceufpa.github.io/InversorTrifasico/InversorTrifasico/SimulacoesMatlab/VSI05ControlePotenciaPI/index.html)
+
+**InversorTrifasico/SimulacoesMatlab/VSI06ControlePotenciaMPC**
+
+- [VSI06 — Controle de potência MPC-FSC](https://linceufpa.github.io/InversorTrifasico/InversorTrifasico/SimulacoesMatlab/VSI06ControlePotenciaMPC/index.html)
+
+**InversorTrifasico/SimulacoesMatlab/VSI07ControleRST2ARX**
+
+- [VSI07 — Controle RST via ARX](https://linceufpa.github.io/InversorTrifasico/InversorTrifasico/SimulacoesMatlab/VSI07ControleRST2ARX/index.html)
+
+**InversorTrifasico/SimulacoesMatlab/VSI08MPCAdaptativoRLS**
+
+- [VSI08 — MPC adaptativo (RLS)](https://linceufpa.github.io/InversorTrifasico/InversorTrifasico/SimulacoesMatlab/VSI08MPCAdaptativoRLS/index.html)
+
+**InversorTrifasico/SimulacoesMatlab/VSI09ControlePotenciaRL**
+
+- [VSI09 — Aprendizagem por reforço](https://linceufpa.github.io/InversorTrifasico/InversorTrifasico/SimulacoesMatlab/VSI09ControlePotenciaRL/index.html)
+
+</details>
+
+
+<details class='mapa-repo'><summary><strong>ConversoresCCCC</strong> <span class='mapa-tenue'>· linceufpa · 18 páginas, 7 apresentações · 2026-12-09</span></summary>
+
+Modelagem, identificação e controle de conversores CC-CC (Buck, Boost, Buck-Boost) na LAUNCHXL-F28379D — UFPA-CAMTUC<br>[Abrir o site](https://linceufpa.github.io/ConversoresCCCC/) · [Repositório](https://github.com/linceufpa/ConversoresCCCC)
+
+
+**página principal**
+
+- [Conversores CC-CC](https://linceufpa.github.io/ConversoresCCCC/index.html)
+
+**Buck/Apresentacao**
+
+- [Conversores CC-CC](https://linceufpa.github.io/ConversoresCCCC/Buck/Apresentacao/Apresentacao.html)
+
+**Buck/Ensaios/BuckBracoInversor**
+
+- [Conversores CC-CC](https://linceufpa.github.io/ConversoresCCCC/Buck/Ensaios/BuckBracoInversor/index.html)
+
+**Buck/Ensaios/ConversoresCCPlacaGaN**
+
+- [Conversores CC-CC](https://linceufpa.github.io/ConversoresCCCC/Buck/Ensaios/ConversoresCCPlacaGaN/index.html)
+
+**Buck/Ensaios/IdentificacaoBuckPRBS**
+
+- [Conversores CC-CC](https://linceufpa.github.io/ConversoresCCCC/Buck/Ensaios/IdentificacaoBuckPRBS/index.html)
+
+**Buck/FonteControlada**
+
+- [Conversores CC-CC](https://linceufpa.github.io/ConversoresCCCC/Buck/FonteControlada/Apresentacao.html)
+
+**Buck/Modelagem**
+
+- [Conversores CC-CC](https://linceufpa.github.io/ConversoresCCCC/Buck/Modelagem/Apresentacao.html)
+- [modelagembuck](https://linceufpa.github.io/ConversoresCCCC/Buck/Modelagem/ModelagemBuck.html)
+
+**Buck/Plano**
+
+- [Plano de Trabalho de Iniciação Científica](https://linceufpa.github.io/ConversoresCCCC/Buck/Plano/PlanoIC01.html)
+
+**BuckRST/00Apresentacao**
+
+- [Conversores CC-CC](https://linceufpa.github.io/ConversoresCCCC/BuckRST/00Apresentacao/00Apresentacao.html) <span class='mapa-slide'>slides</span>
+
+**BuckRST/01ModeloMedio**
+
+- [Conversores CC-CC](https://linceufpa.github.io/ConversoresCCCC/BuckRST/01ModeloMedio/01ModeloMedio.html) <span class='mapa-slide'>slides</span>
+
+**BuckRST/02Parametrizacao**
+
+- [Conversores CC-CC](https://linceufpa.github.io/ConversoresCCCC/BuckRST/02Parametrizacao/02Parametrizacao.html) <span class='mapa-slide'>slides</span>
+
+**BuckRST/03MalhaAberta**
+
+- [Conversores CC-CC](https://linceufpa.github.io/ConversoresCCCC/BuckRST/03MalhaAberta/03MalhaAberta.html) <span class='mapa-slide'>slides</span>
+
+**BuckRST/04Identificacao**
+
+- [Conversores CC-CC](https://linceufpa.github.io/ConversoresCCCC/BuckRST/04Identificacao/04Identificacao.html) <span class='mapa-slide'>slides</span>
+
+**BuckRST/05ControlePI**
+
+- [Conversores CC-CC](https://linceufpa.github.io/ConversoresCCCC/BuckRST/05ControlePI/05ControlePI.html) <span class='mapa-slide'>slides</span>
+
+**BuckRST/06ControleRST**
+
+- [Conversores CC-CC](https://linceufpa.github.io/ConversoresCCCC/BuckRST/06ControleRST/06ControleRST.html) <span class='mapa-slide'>slides</span>
+
+**CC2CC/IdentificacaoMotorGerador**
+
+- [Motor Gerador Indentificação.html](https://linceufpa.github.io/ConversoresCCCC/CC2CC/IdentificacaoMotorGerador/Motor Gerador Indentificação.html)
+
+**CC2CC/Plano**
+
+- [Plano de Trabalho de Iniciação Científica](https://linceufpa.github.io/ConversoresCCCC/CC2CC/Plano/PlanoIC02.html)
+
+</details>
+
+
+<details class='mapa-repo'><summary><strong>ProjetosCCS</strong> <span class='mapa-tenue'>· linceufpa · 9 páginas · 2026-12-07</span></summary>
+
+Projetos do Code Composer Studio com a LaunchPad C2000 LAUNCHXL-F28379D: filtro Sallen-Key e motor-gerador, com notas e apresentações em Quarto. Buck e inversor trifásico: ver ConversoresPotencia.<br>[Abrir o site](https://linceufpa.github.io/ProjetosCCS/) · [Repositório](https://github.com/linceufpa/ProjetosCCS)
+
+
+**página principal**
+
+- [Projetos CCS](https://linceufpa.github.io/ProjetosCCS/index.html)
+
+**FiltroSK**
+
+- [Identificação_MMQ.html](https://linceufpa.github.io/ProjetosCCS/FiltroSK/Identificação_MMQ.html)
+- [modelagem-analítica.html](https://linceufpa.github.io/ProjetosCCS/FiltroSK/modelagem-analítica.html)
+
+**Notas**
+
+- [Placa LAUNCHXL-F28379D](https://linceufpa.github.io/ProjetosCCS/Notas/Nota01LaunchPadF28379D.html)
+
+**Notas/ControlePI**
+
+- [Projetos CCS](https://linceufpa.github.io/ProjetosCCS/Notas/ControlePI/index.html)
+
+**Notas/ControlePreditivo**
+
+- [Projetos CCS](https://linceufpa.github.io/ProjetosCCS/Notas/ControlePreditivo/index.html)
+
+**Notas/ControleProporcional**
+
+- [Projetos CCS](https://linceufpa.github.io/ProjetosCCS/Notas/ControleProporcional/index.html)
+
+**Notas/ControleSallenKey**
+
+- [Planejamento dos Ensaios de Controle](https://linceufpa.github.io/ProjetosCCS/Notas/ControleSallenKey/index.html)
+
+**Notas/IdentificacaoSallenKeyPRBS**
+
+- [Projetos CCS](https://linceufpa.github.io/ProjetosCCS/Notas/IdentificacaoSallenKeyPRBS/index.html)
+
+</details>
+
+
+- **PlataformaLINCE** 🔒 <span class='mapa-tenue'>· linceufpa · privado (sem acesso público) · 2026-12-07</span>
+
+- **MicroRede** 🔒 <span class='mapa-tenue'>· linceufpa · privado (sem acesso público) · 2026-12-07</span>
+
+- **[LaboratorioControle](https://github.com/linceufpa/LaboratorioControle)** <span class='mapa-tenue'>· linceufpa · sem site · 2024-08-27</span><br>Códigos e documentos da disciplina de Laboratório de Controle (UFPA-CAMTUC-FEE)
+
+- **[Prototipo-ModuloImpressao](https://github.com/linceufpa/Prototipo-ModuloImpressao)** <span class='mapa-tenue'>· linceufpa · sem site · 2024-08-22</span><br>Códigos e documentos da bancada de controle de trilho de impressora.
+
+- **[Projeto-Aeropendulo](https://github.com/linceufpa/Projeto-Aeropendulo)** <span class='mapa-tenue'>· linceufpa · sem site · 2024-03-26</span><br>
+
+- **Filtro-SK** 🔒 <span class='mapa-tenue'>· linceufpa · privado (sem acesso público) · 2026-12-07</span>
+
+## LINCE: orientações concluídas e pesquisa {#lince-orienta-es-conclu-das-e-pesquisa}
+
+<details class='mapa-repo'><summary><strong>AnaliseDGA</strong> <span class='mapa-tenue'>· linceufpa · 6 páginas, 1 apresentação · 2026-12-07</span></summary>
+
+Mestrado de Otacílio Rodrigues Oliveira Filho (PPCA/UFPA, 2024): diagnóstico de faltas em transformadores por análise de gases dissolvidos (DGA) com ANN, KNN e Duval<br>[Abrir o site](https://linceufpa.github.io/AnaliseDGA/) · [Repositório](https://github.com/linceufpa/AnaliseDGA)
+
+
+**página principal**
+
+- [Diagnóstico de transformadores por análise DGA](https://linceufpa.github.io/AnaliseDGA/index.html)
+
+**Apresentacao**
+
+- [Análise DGA](https://linceufpa.github.io/AnaliseDGA/Apresentacao/apresentacao.html) <span class='mapa-slide'>slides</span>
+
+**DataSet**
+
+- [Dataset DGA](https://linceufpa.github.io/AnaliseDGA/DataSet/Dataset.html)
+
+**ResultadosMestrado**
+
+- [knn](https://linceufpa.github.io/AnaliseDGA/ResultadosMestrado/Knn.html)
+- [rna](https://linceufpa.github.io/AnaliseDGA/ResultadosMestrado/RNA.html)
+- [Universidade Federal do Pará](https://linceufpa.github.io/AnaliseDGA/ResultadosMestrado/SistemaDiagnosticoInteligente.html)
+
+</details>
+
+
+<details class='mapa-repo'><summary><strong>DiagnosticoMalaria</strong> <span class='mapa-tenue'>· linceufpa · 4 páginas, 1 apresentação · 2026-12-07</span></summary>
+
+Mestrado de Raphael Saraiva de Sousa (PPCA/UFPA, 2026): detecção de malária em esfregaços sanguíneos por redes neurais convolucionais<br>[Abrir o site](https://linceufpa.github.io/DiagnosticoMalaria/) · [Repositório](https://github.com/linceufpa/DiagnosticoMalaria)
+
+
+**página principal**
+
+- [malaria_3_modelos](https://linceufpa.github.io/DiagnosticoMalaria/Malaria_3_modelos.html)
+- [malaria_3_modelos_3casasdecimais](https://linceufpa.github.io/DiagnosticoMalaria/Malaria_3_modelos_3CasasDecimais.html)
+- [Detecção de malária por aprendizagem profunda](https://linceufpa.github.io/DiagnosticoMalaria/index.html)
+
+**AvaliacaoPorPaciente**
+
+- [Malária](https://linceufpa.github.io/DiagnosticoMalaria/AvaliacaoPorPaciente/apresentacao.html) <span class='mapa-slide'>slides</span>
+
+</details>
+
+
+<details class='mapa-repo'><summary><strong>PIDAlgoritmoGenetico</strong> <span class='mapa-tenue'>· linceufpa · 3 páginas · 2026-12-07</span></summary>
+
+TCC de Diego Antonio Silva de Jesus (UFPA, 2023): sintonia de controladores PID para bancada motor-gerador por algoritmos genéticos (PyGad)<br>[Abrir o site](https://linceufpa.github.io/PIDAlgoritmoGenetico/) · [Repositório](https://github.com/linceufpa/PIDAlgoritmoGenetico)
+
+- [pygad](https://linceufpa.github.io/PIDAlgoritmoGenetico/PyGad.html)
+- [sintoniak](https://linceufpa.github.io/PIDAlgoritmoGenetico/SintoniaK.html)
+- [Otimização de PID por algoritmo genético](https://linceufpa.github.io/PIDAlgoritmoGenetico/index.html)
+
+</details>
+
+
+- **IdentificacaoJusante** 🔒 <span class='mapa-tenue'>· linceufpa · privado (sem acesso público) · 2026-12-07</span>
+
+- **ImputacaoInsolacao** 🔒 <span class='mapa-tenue'>· linceufpa · privado (sem acesso público) · 2026-12-06</span>
+
+## Administrativo {#administrativo}
+
+- **ProgressaoAssociadoII** 🔒 <span class='mapa-tenue'>· raphateixeira · privado (sem acesso público) · 2026-12-03</span>
+
+## Infraestrutura {#infraestrutura}
+
+- **[.github](https://github.com/raphateixeira/.github)** <span class='mapa-tenue'>· raphateixeira · sem site · 2026-10-25</span><br>Infraestrutura compartilhada dos repositórios: workflow reutilizável de publicação Quarto → GitHub Pages e o tema visual TemaRTx.scss.
+
+- **[raphateixeira](https://github.com/raphateixeira/raphateixeira)** <span class='mapa-tenue'>· raphateixeira · sem site · 2026-12-09</span><br>Repositório do perfil.
+
+- **[linceufpa](https://github.com/linceufpa/linceufpa)** <span class='mapa-tenue'>· linceufpa · sem site · 2026-12-07</span><br>Perfil do LINCE — Laboratório de Inteligência, Controle e Eletrônica (UFPA Tucuruí)
+
+
+---
+
+<span class='mapa-tenue'>Para atualizar: `python3 scripts/gerar_mapa.py` no repositório do site e depois commit e push.</span>
