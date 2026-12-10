@@ -92,7 +92,6 @@ page-layout: full
           <a href="https://raphateixeira.github.io/DMD-EDMD/">DMD e EDMD</a>
           <a href="https://raphateixeira.github.io/SINDy/">SINDy</a>
           <a href="https://raphateixeira.github.io/RL/">Aprendizagem por reforço</a>
-          <a href="https://raphateixeira.github.io/Notas/fundamentos/controle-baseado-dados/">Panorama</a>
         </div>
       </div>
     </div>
@@ -104,6 +103,7 @@ page-layout: full
         <div class="site-chips">
           <a href="https://linceufpa.github.io/ConversoresCCCC/">Conversores CC-CC</a>
           <a href="https://linceufpa.github.io/InversorTrifasico/">Inversor trifásico</a>
+          <a href="https://raphateixeira.github.io/ConversoresEnergia/">Notas de conversores</a>
         </div>
       </div>
     </div>
@@ -115,6 +115,7 @@ page-layout: full
         <div class="site-chips">
           <a href="https://linceufpa.github.io/InversorTrifasico/#conectado-rede">Inversor conectado à rede</a>
           <a href="https://linceufpa.github.io/ProjetosCCS/">ProjetosCCS</a>
+          <a href="https://raphateixeira.github.io/ControleMPC/">Fundamentos de MPC</a>
         </div>
       </div>
     </div>

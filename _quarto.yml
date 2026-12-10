@@ -27,7 +27,21 @@ website:
       - text: "LINCE"
         href: LINCE/index.qmd
       - text: "Notas"
-        href: https://raphateixeira.github.io/Notas/
+        menu:
+          - text: "Notas de leitura"
+            href: https://raphateixeira.github.io/Notas/
+          - text: "---"
+          - text: "Fundamentos"
+          - text: "Identificação de Sistemas"
+            href: https://raphateixeira.github.io/IdentificacaoSistemas/
+          - text: "Controle Digital"
+            href: https://raphateixeira.github.io/ControleDigital/
+          - text: "Controle Preditivo (MPC)"
+            href: https://raphateixeira.github.io/ControleMPC/
+          - text: "Resposta em Frequência"
+            href: https://raphateixeira.github.io/RespostaFrequencia/
+          - text: "Conversores de Energia"
+            href: https://raphateixeira.github.io/ConversoresEnergia/
       - text: "Documentos"
         href: Documentos/index.qmd
       - text: "Mapa"

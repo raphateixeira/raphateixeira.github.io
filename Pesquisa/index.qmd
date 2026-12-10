@@ -25,7 +25,6 @@ Projeto de controladores e identificação de dinâmicas diretamente a partir de
 - [DMD e EDMD](https://raphateixeira.github.io/DMD-EDMD/) — decomposição em modos dinâmicos e sua extensão: algoritmos e prática
 - [SINDy](https://raphateixeira.github.io/SINDy/) — identificação esparsa de dinâmicas não lineares
 - [Aprendizagem por reforço](https://raphateixeira.github.io/RL/) — MDPs, Bellman e Q-learning × LQR
-- [Panorama](https://raphateixeira.github.io/Notas/fundamentos/controle-baseado-dados/) — como as técnicas se interconectam
 :::
 
 ::: {.site-cartao}
