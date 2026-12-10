@@ -94,7 +94,6 @@ Levantados na [Biblioteca Digital de Monografias da UFPA (BDM)](https://bdm.ufpa
 - **Yuri de Oliveira Cota**, 2023
 - **Ayla Lis Lopes Santos**, 2022: [Previsão de vazão afluente da UHE-Tucuruí por redes neurais recorrentes LSTM](https://bdm.ufpa.br/items/bb3e5ca8-fd2d-46e1-a3da-a24d976f27ee)
 - **Marcio Gabriel dos Santos de Araújo**, 2022
-- **Talita Agnes da Cunha Araújo**, 2022
 - **Paulo Ítalo Moreira da Silva** e **Nielson Miranda Faria**, 2014: [Estratégia de controle PI com adaptação fuzzy no acionamento elétrico por orientação de campo do motor de indução](https://bdm.ufpa.br/items/c0ac52c3-12cc-441c-8976-c682e95887ab)
 :::
 
