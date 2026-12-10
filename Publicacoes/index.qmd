@@ -105,3 +105,16 @@ Levantados na [Biblioteca Digital de Monografias da UFPA (BDM)](https://bdm.ufpa
 :::
 
 :::
+
+```{=html}
+<script>
+// Abre a aba interna pelo endereço: /Publicacoes/#orientacoes ou #publicacoes.
+document.addEventListener("DOMContentLoaded", function () {
+  var alvo = { "#orientacoes": "Orientações", "#publicacoes": "Publicações" }[location.hash];
+  if (!alvo) return;
+  document.querySelectorAll('.panel-tabset [role="tab"]').forEach(function (a) {
+    if (a.textContent.trim() === alvo) { a.click(); a.scrollIntoView(); }
+  });
+});
+</script>
+```
