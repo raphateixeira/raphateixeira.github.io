@@ -24,31 +24,12 @@ page-layout: full
 </div>
 ```
 
-## XXVI CBA 2026 — São Paulo
-
-```{=html}
-<div class="site-destaques">
-  <div class="site-destaque">
-    <div class="site-destaque-tipo">Congresso · CBA 2026</div>
-    <h3>Controle Preditivo Multivariável com Identificação Paramétrica Recursiva de Sistema Térmico</h3>
-    <p><strong>Teixeira, R. B.</strong> et al. Anais do XXVI Congresso Brasileiro de Automática.</p>
-  </div>
-  <div class="site-destaque">
-    <div class="site-destaque-tipo">Congresso · CBA 2026</div>
-    <h3>Emulação de Controle Preditivo via Redes Neurais Aplicado a Sistema Térmico</h3>
-    <p><strong>Teixeira, R. B.</strong> et al. Anais do XXVI Congresso Brasileiro de Automática.</p>
-  </div>
-  <div class="site-destaque">
-    <div class="site-destaque-tipo">Congresso · CBA 2026</div>
-    <h3>FCS-MPC com ARX Adaptativo via RLS para Controle P-Q Robusto a Variações Paramétricas em Inversores Trifásicos Conectados à Rede</h3>
-    <p><strong>Teixeira, R. B.</strong> et al. Anais do XXVI Congresso Brasileiro de Automática.</p>
-  </div>
-</div>
-```
-
 ## Artigos publicados
 
 ::: {.site-lista-pubs}
+- Farias, O. D., **Teixeira, R. B.** (2026). FCS-MPC com ARX adaptativo via RLS para controle P-Q robusto a variações paramétricas em inversores trifásicos conectados à rede. *Anais do XXVI Congresso Brasileiro de Automática (CBA)*, São Paulo.
+- Costa Junior, C. S., **Teixeira, R. B.** (2026). Controle preditivo multivariável com identificação paramétrica recursiva de sistema térmico. *Anais do XXVI Congresso Brasileiro de Automática (CBA)*, São Paulo.
+- **Teixeira, R. B.** et al. (2026). Emulação de controle preditivo via redes neurais aplicado a sistema térmico. *Anais do XXVI Congresso Brasileiro de Automática (CBA)*, São Paulo.
 - Sousa, R. S., **Teixeira, R. B.** (2026). [Diagnóstico automatizado da malária em imagens de esfregaços sanguíneos por meio de aprendizagem profunda](https://doi.org/10.54899/dcs.v23i88.4926). *Revista DCS*.
 - Gonçalves, A. G. A., **Teixeira, R. B.**, Santos, A., Moreira, G., Martins, K., Silva, C. (2025). [Previsão de vazão afluente da UHE-Tucuruí usando redes neurais](https://doi.org/10.29327/1842969.1-121). *Anais do XVII Simpósio Brasileiro de Automação Inteligente (SBAI) / XI Simpósio Brasileiro de Sistemas Elétricos (SBSE)*.
 - Silva, V. A. O. da, **Teixeira, R. B.** (2025). [Clustering of spatio-temporal precipitation patterns in the Legal Amazon using deep convolutional autoencoder](https://doi.org/10.5902/2179460X85042). *Ciência e Natura*, v. 47, e85042.
