@@ -7,10 +7,10 @@ page-layout: full
 <!-- GERADO por scripts/gerar_mapa.py em 2026-12-09. Não editar à mão: rode o script de novo. -->
 
 ::: {.mapa-resumo}
-**40 repositórios** nas contas [raphateixeira](https://github.com/raphateixeira) e
+**41 repositórios** nas contas [raphateixeira](https://github.com/raphateixeira) e
 [linceufpa](https://github.com/linceufpa) (13 privados 🔒, listados sem link) ·
-**21 sites** ·
-**299 páginas**. Atualizado em 09/12/2026.
+**22 sites** ·
+**297 páginas**. Atualizado em 09/12/2026.
 :::
 
 Clique no nome de um repositório para ver as páginas do site, agrupadas por pasta.
@@ -18,10 +18,10 @@ Clique no nome de um repositório para ver as páginas do site, agrupadas por pa
 
 | Categoria | Repositórios | Com site | Páginas |
 |---|---:|---:|---:|
-| [Site pessoal (hub)](#site-pessoal-hub) | 1 | 1 | 23 |
+| [Site pessoal (hub)](#site-pessoal-hub) | 1 | 1 | 24 |
 | [Ensino](#ensino) | 1 | 1 | 91 |
 | [Projetos: Laboratório Virtual](#projetos-laborat-rio-virtual) | 1 | 1 | 2 |
-| [Notas de estudo](#notas-de-estudo) | 5 | 5 | 86 |
+| [Notas de estudo](#notas-de-estudo) | 5 | 5 | 79 |
 | [Pesquisa: controle baseado em dados](#pesquisa-controle-baseado-em-dados) | 5 | 5 | 28 |
 | [Pesquisa: projetos e artigos](#pesquisa-projetos-e-artigos) | 5 | 0 | 0 |
 | [Orientações em andamento ou arquivadas](#orienta-es-em-andamento-ou-arquivadas) | 3 | 1 | 2 |
@@ -29,6 +29,7 @@ Clique no nome de um repositório para ver as páginas do site, agrupadas por pa
 | [LINCE: orientações concluídas e pesquisa](#lince-orienta-es-conclu-das-e-pesquisa) | 5 | 3 | 13 |
 | [Administrativo](#administrativo) | 1 | 0 | 0 |
 | [Infraestrutura](#infraestrutura) | 3 | 0 | 0 |
+| [Outros (sem categoria em scripts/gerar_mapa.py)](#outros-sem-categoria-em-scripts-gerar-mapa-py) | 1 | 1 | 4 |
 
 ## Site pessoal (hub) {#site-pessoal-hub}
 
@@ -38,6 +39,7 @@ Site do Prof. Raphael Teixeira · [Abrir o site](https://raphateixeira.github.io
 - [Documentos](https://raphateixeira.github.io/Documentos/index.html)
 - [Editais](https://raphateixeira.github.io/Editais/index.html)
 - [LINCE](https://raphateixeira.github.io/LINCE/index.html)
+- [Mapa](https://raphateixeira.github.io/Mapa/index.html)
 - [Pesquisa](https://raphateixeira.github.io/Pesquisa/index.html)
 - [Prof. Dr. Raphael Teixeira — Perfil](https://raphateixeira.github.io/Perfil/index.html)
 - [Publicações](https://raphateixeira.github.io/Publicacoes/index.html)
@@ -290,23 +292,6 @@ Anotações de livros e artigos para ensino e pesquisa. · [Abrir o site](https:
 - [MPC / DMC](https://raphateixeira.github.io/Notas/tikz/categorias/mpc-dmc.html)
 
 </details>
-<details class='mapa-repo'><summary><strong>Fundamentos</strong> <span class='mapa-tenue'>· 7 páginas, 5 apresentações</span></summary>
-
-
-**controle-baseado-dados**
-
-- [Notas](https://raphateixeira.github.io/Notas/fundamentos/controle-baseado-dados/CBD01.html) <span class='mapa-slide'>slides</span>
-- [Notas](https://raphateixeira.github.io/Notas/fundamentos/controle-baseado-dados/CBD02.html) <span class='mapa-slide'>slides</span>
-- [Controle Baseado em Dados](https://raphateixeira.github.io/Notas/fundamentos/controle-baseado-dados/index.html)
-
-**conversores-energia**
-
-- [Notas](https://raphateixeira.github.io/Notas/fundamentos/conversores-energia/Cap01Introducao.html) <span class='mapa-slide'>slides</span>
-- [Notas](https://raphateixeira.github.io/Notas/fundamentos/conversores-energia/Cap05ConversoresCCCC.html) <span class='mapa-slide'>slides</span>
-- [Notas](https://raphateixeira.github.io/Notas/fundamentos/conversores-energia/Cap06Inversores.html) <span class='mapa-slide'>slides</span>
-- [Conversores de Energia](https://raphateixeira.github.io/Notas/fundamentos/conversores-energia/index.html)
-
-</details>
 <details class='mapa-repo'><summary><strong>Leituras</strong> <span class='mapa-tenue'>· 30 páginas, 16 apresentações</span></summary>
 
 
@@ -431,7 +416,7 @@ Anotações de livros e artigos para ensino e pesquisa. · [Abrir o site](https:
 
 ### Outros repositórios desta categoria
 
-<details class='mapa-repo'><summary><strong>IdentificacaoSistemas</strong> <span class='mapa-tenue'>· raphateixeira · 6 páginas · 2026-12-09</span></summary>
+<details class='mapa-repo'><summary><strong>IdentificacaoSistemas</strong> <span class='mapa-tenue'>· raphateixeira · 6 páginas · 2026-12-10</span></summary>
 
 Identificação de sistemas: mínimos quadrados, PRBS, ARX, OE e LIT — notas de estudo (Quarto)<br>[Abrir o site](https://raphateixeira.github.io/IdentificacaoSistemas/) · [Repositório](https://github.com/raphateixeira/IdentificacaoSistemas)
 
@@ -451,7 +436,7 @@ Identificação de sistemas: mínimos quadrados, PRBS, ARX, OE e LIT — notas d
 </details>
 
 
-<details class='mapa-repo'><summary><strong>RespostaFrequencia</strong> <span class='mapa-tenue'>· raphateixeira · 7 páginas, 6 apresentações · 2026-12-09</span></summary>
+<details class='mapa-repo'><summary><strong>RespostaFrequencia</strong> <span class='mapa-tenue'>· raphateixeira · 7 páginas, 6 apresentações · 2026-12-10</span></summary>
 
 Resposta em frequência: Bode, Nyquist, Nichols, margens e sensibilidade — notas de estudo (Quarto)<br>[Abrir o site](https://raphateixeira.github.io/RespostaFrequencia/) · [Repositório](https://github.com/raphateixeira/RespostaFrequencia)
 
@@ -472,7 +457,7 @@ Resposta em frequência: Bode, Nyquist, Nichols, margens e sensibilidade — not
 </details>
 
 
-<details class='mapa-repo'><summary><strong>ControleDigital</strong> <span class='mapa-tenue'>· raphateixeira · 5 páginas, 1 apresentação · 2026-12-09</span></summary>
+<details class='mapa-repo'><summary><strong>ControleDigital</strong> <span class='mapa-tenue'>· raphateixeira · 5 páginas, 1 apresentação · 2026-12-10</span></summary>
 
 Controle digital: transformada Z, equivalentes discretos e projeto de controladores digitais — notas de estudo (Quarto)<br>[Abrir o site](https://raphateixeira.github.io/ControleDigital/) · [Repositório](https://github.com/raphateixeira/ControleDigital)
 
@@ -491,7 +476,7 @@ Controle digital: transformada Z, equivalentes discretos e projeto de controlado
 </details>
 
 
-<details class='mapa-repo'><summary><strong>ControleMPC</strong> <span class='mapa-tenue'>· raphateixeira · 2 páginas · 2026-12-09</span></summary>
+<details class='mapa-repo'><summary><strong>ControleMPC</strong> <span class='mapa-tenue'>· raphateixeira · 2 páginas · 2026-12-10</span></summary>
 
 Controle preditivo (MPC): formulação de horizonte finito e simulação em Python — notas de estudo (Quarto)<br>[Abrir o site](https://raphateixeira.github.io/ControleMPC/) · [Repositório](https://github.com/raphateixeira/ControleMPC)
 
@@ -542,7 +527,7 @@ DeePC — controle preditivo direto dos dados: fundamentos, exemplos e aplicaç�
 </details>
 
 
-<details class='mapa-repo'><summary><strong>Koopman</strong> <span class='mapa-tenue'>· raphateixeira · 4 páginas, 2 apresentações · 2026-12-09</span></summary>
+<details class='mapa-repo'><summary><strong>Koopman</strong> <span class='mapa-tenue'>· raphateixeira · 4 páginas, 2 apresentações · 2026-12-10</span></summary>
 
 Operador de Koopman: linearização global de sistemas não lineares e Koopman-MPC (notas e apresentações)<br>[Abrir o site](https://raphateixeira.github.io/Koopman/) · [Repositório](https://github.com/raphateixeira/Koopman)
 
@@ -560,7 +545,7 @@ Operador de Koopman: linearização global de sistemas não lineares e Koopman-M
 </details>
 
 
-<details class='mapa-repo'><summary><strong>DMD-EDMD</strong> <span class='mapa-tenue'>· raphateixeira · 3 páginas, 2 apresentações · 2026-12-08</span></summary>
+<details class='mapa-repo'><summary><strong>DMD-EDMD</strong> <span class='mapa-tenue'>· raphateixeira · 3 páginas, 2 apresentações · 2026-12-10</span></summary>
 
 Decomposição em modos dinâmicos (DMD) e EDMD: algoritmos e prática (notas, apresentações e códigos)<br>[Abrir o site](https://raphateixeira.github.io/DMD-EDMD/) · [Repositório](https://github.com/raphateixeira/DMD-EDMD)
 
@@ -577,7 +562,7 @@ Decomposição em modos dinâmicos (DMD) e EDMD: algoritmos e prática (notas, a
 </details>
 
 
-<details class='mapa-repo'><summary><strong>SINDy</strong> <span class='mapa-tenue'>· raphateixeira · 4 páginas, 2 apresentações · 2026-12-09</span></summary>
+<details class='mapa-repo'><summary><strong>SINDy</strong> <span class='mapa-tenue'>· raphateixeira · 4 páginas, 2 apresentações · 2026-12-10</span></summary>
 
 Identificação esparsa de dinâmicas não lineares (SINDy): formulação, STLSQ e prática<br>[Abrir o site](https://raphateixeira.github.io/SINDy/) · [Repositório](https://github.com/raphateixeira/SINDy)
 
@@ -595,7 +580,7 @@ Identificação esparsa de dinâmicas não lineares (SINDy): formulação, STLSQ
 </details>
 
 
-<details class='mapa-repo'><summary><strong>RL</strong> <span class='mapa-tenue'>· raphateixeira · 4 páginas, 2 apresentações · 2026-12-08</span></summary>
+<details class='mapa-repo'><summary><strong>RL</strong> <span class='mapa-tenue'>· raphateixeira · 4 páginas, 2 apresentações · 2026-12-10</span></summary>
 
 Aprendizagem por reforço para controle: MDPs, Bellman, Q-learning × LQR<br>[Abrir o site](https://raphateixeira.github.io/RL/) · [Repositório](https://github.com/raphateixeira/RL)
 
@@ -621,7 +606,7 @@ Aprendizagem por reforço para controle: MDPs, Bellman, Q-learning × LQR<br>[Ab
 
 - **dBloco** 🔒 <span class='mapa-tenue'>· raphateixeira · privado (sem acesso público) · 2026-12-08</span>
 
-- **Artigos2027** 🔒 <span class='mapa-tenue'>· raphateixeira · privado (sem acesso público) · 2026-12-09</span>
+- **Artigos2027** 🔒 <span class='mapa-tenue'>· raphateixeira · privado (sem acesso público) · 2026-12-10</span>
 
 - **BolsaProdutividade** 🔒 <span class='mapa-tenue'>· raphateixeira · privado (sem acesso público) · 2026-12-07</span>
 
@@ -675,7 +660,7 @@ Site do LINCE-UFPA no GitHub<br>[Abrir o site](https://linceufpa.github.io/) · 
 </details>
 
 
-<details class='mapa-repo'><summary><strong>InversorTrifasico</strong> <span class='mapa-tenue'>· linceufpa · 21 páginas · 2026-12-07</span></summary>
+<details class='mapa-repo'><summary><strong>InversorTrifasico</strong> <span class='mapa-tenue'>· linceufpa · 21 páginas · 2026-12-10</span></summary>
 
 Modelagem, identificação e controle de conversores de potência (Buck, inversor trifásico com carga RL e conectado à rede, microrredes): simulação MATLAB/Simulink, firmware C2000 (LAUNCHXL-F28379D) e ensaios. UFPA.<br>[Abrir o site](https://linceufpa.github.io/InversorTrifasico/) · [Repositório](https://github.com/linceufpa/InversorTrifasico)
 
@@ -767,7 +752,7 @@ Modelagem, identificação e controle de conversores de potência (Buck, inverso
 </details>
 
 
-<details class='mapa-repo'><summary><strong>ConversoresCCCC</strong> <span class='mapa-tenue'>· linceufpa · 18 páginas, 7 apresentações · 2026-12-09</span></summary>
+<details class='mapa-repo'><summary><strong>ConversoresCCCC</strong> <span class='mapa-tenue'>· linceufpa · 18 páginas, 7 apresentações · 2026-12-10</span></summary>
 
 Modelagem, identificação e controle de conversores CC-CC (Buck, Boost, Buck-Boost) na LAUNCHXL-F28379D — UFPA-CAMTUC<br>[Abrir o site](https://linceufpa.github.io/ConversoresCCCC/) · [Repositório](https://github.com/linceufpa/ConversoresCCCC)
 
@@ -969,6 +954,26 @@ TCC de Diego Antonio Silva de Jesus (UFPA, 2023): sintonia de controladores PID 
 - **[raphateixeira](https://github.com/raphateixeira/raphateixeira)** <span class='mapa-tenue'>· raphateixeira · sem site · 2026-12-09</span><br>Repositório do perfil.
 
 - **[linceufpa](https://github.com/linceufpa/linceufpa)** <span class='mapa-tenue'>· linceufpa · sem site · 2026-12-07</span><br>Perfil do LINCE — Laboratório de Inteligência, Controle e Eletrônica (UFPA Tucuruí)
+
+## Outros (sem categoria em scripts/gerar_mapa.py) {#outros-sem-categoria-em-scripts-gerar-mapa-py}
+
+<details class='mapa-repo'><summary><strong>ConversoresEnergia</strong> <span class='mapa-tenue'>· raphateixeira · 4 páginas, 3 apresentações · 2026-12-10</span></summary>
+
+Conversores de energia: eletrônica de potência, conversores CC-CC e CC-CA — notas de estudo (Quarto)<br>[Abrir o site](https://raphateixeira.github.io/ConversoresEnergia/) · [Repositório](https://github.com/raphateixeira/ConversoresEnergia)
+
+
+**página principal**
+
+- [Conversores de Energia](https://raphateixeira.github.io/ConversoresEnergia/index.html)
+
+**Notas**
+
+- [Conversores de Energia](https://raphateixeira.github.io/ConversoresEnergia/Notas/Cap01Introducao.html) <span class='mapa-slide'>slides</span>
+- [Conversores de Energia](https://raphateixeira.github.io/ConversoresEnergia/Notas/Cap05ConversoresCCCC.html) <span class='mapa-slide'>slides</span>
+- [Conversores de Energia](https://raphateixeira.github.io/ConversoresEnergia/Notas/Cap06Inversores.html) <span class='mapa-slide'>slides</span>
+
+</details>
+
 
 
 ---
