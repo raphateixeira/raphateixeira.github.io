@@ -24,6 +24,8 @@ website:
         href: Projetos/index.qmd
       - text: "Publicações"
         href: Publicacoes/index.qmd
+      - text: "Orientações"
+        href: Orientacoes/index.qmd
       - text: "LINCE"
         href: LINCE/index.qmd
       - text: "Notas"

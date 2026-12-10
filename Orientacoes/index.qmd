@@ -1,0 +1,63 @@
+---
+title: "Orientações"
+subtitle: "Dissertações de mestrado e trabalhos de conclusão de curso orientados."
+page-layout: full
+---
+
+<!-- Estilos em custom.scss (.site-lista-pubs). Nomes sem link: trabalho ainda não localizado
+     no repositório institucional ou na BDM. Links "repositório" só para repositórios públicos. -->
+
+## Mestrado
+
+Levantadas no [repositório institucional da UFPA](https://repositorio.ufpa.br/) (Programa de Pós-Graduação em Computação Aplicada).
+
+::: {.site-lista-pubs}
+- **Wanderley Pereira dos Santos**, 2026: [Modelagem da dinâmica hidrológica para previsão do nível de jusante da UHE Tucuruí por redes neurais artificiais](https://repositorio.ufpa.br/items/9e24becc-5512-4e8c-8e5a-f0ed069fd456) (coorientação: Cleison Daniel Silva; [página no LINCE](https://linceufpa.github.io/Publicacoes/))
+- **Raphael Saraiva de Sousa**, 2026: [Aprendizagem profunda aplicada ao diagnóstico de malária por imagem utilizando transferência de aprendizagem](../Documentos/Dissertacoes/Dissertacao_RaphaelSaraiva_2026.pdf) (PDF; artigo derivado na [Revista DCS](https://doi.org/10.54899/dcs.v23i88.4926); [repositório](https://github.com/linceufpa/DiagnosticoMalaria/tree/main/))
+- **Otacílio Rodrigues de Oliveira Filho**, 2024: [Diagnóstico inteligente de faltas em transformadores baseado na análise de gás dissolvido em óleo](https://repositorio.ufpa.br/items/eeecc00f-702c-453c-968a-867779a14a70) ([repositório](https://linceufpa.github.io/AnaliseDGA/))
+- **Vander Augusto Oliveira da Silva**, 2023: [Clusterização de padrões espaço-temporais de precipitação na Amazônia via deep convolutional autoencoder](https://repositorio.ufpa.br/items/17f6aaf3-d98b-4ac9-b167-ef6417cc892e)
+:::
+
+### Em andamento
+
+::: {.site-lista-pubs}
+- **Oséias Dias de Farias** (PPCA, ingresso em 2025): controle preditivo de conjunto finito (FCS-MPC) de conversor VSC trifásico conectado à rede.
+- **Gabriel dos Santos Moreira** (PPCA, ingresso em 2024).
+:::
+
+## Trabalhos de conclusão de curso
+
+Levantados na [Biblioteca Digital de Monografias da UFPA (BDM)](https://bdm.ufpa.br/) e no SIGAA (os sem link ainda não foram localizados na BDM).
+
+::: {.site-lista-pubs}
+- **Carlos Soares Costa Junior**, 2026
+- **Angello Gabriel Alves Gonçalves**, 2026
+- **Jade Melo da Conceição**, 2026
+- **Diego Guimarães dos Santos**, 2026
+- **Raissa Stephany Teixeira Paiva**, 2025: [Filtro Sallen-Key como pocket-lab para ensino de identificação e controle de sistemas dinâmicos](https://bdm.ufpa.br/items/f010c31b-a220-4e7a-8d31-bee892d965aa)
+- **Thalyson Brendon Barbosa Silva**, 2025
+- **Francisco Rodrigo Costa da Silva**, 2025
+- **Karine Brito da Silva**, 2024: [Monitoramento de armazenagem de grãos em silos utilizando o sensor Micropilot FMR67 e o ambiente de automação TIA Portal](https://bdm.ufpa.br/items/ce1a5711-546e-402e-a557-cec6111a9ff2)
+- **Dário Fernando da Silva Panagio**, 2024: [Projeto e implementação do sistema de potência elétrica do satélite ST-OBSAT-01](https://bdm.ufpa.br/items/5be15dfa-e0f6-4205-b620-d56bb9f46988)
+- **Denilson Costa da Silva**, 2024
+- **Victor Emanoel Leite Sousa**, 2024
+- **Alexandre Montibeller de Oliveira**, 2023: [Controle de robô pêndulo invertido sobre duas rodas por abordagem analítica e experimental](https://bdm.ufpa.br/items/02b3eae4-76e8-405c-9d9b-daf4247af393)
+- **Telson Galdino Pinheiro Teixeira**, 2023: [Modelagem e controle de robô pêndulo invertido sobre rodas](https://bdm.ufpa.br/items/f5cfc675-b524-4f58-a962-ac989c8c5827)
+- **Diego Antonio Silva de Jesus**, 2023: [Otimização evolutiva de controladores PID para bancadas motor-gerador utilizando algoritmos genéticos e PyGad](https://bdm.ufpa.br/items/67f3bf00-b13a-4817-821f-7e6faaab85da) ([repositório](https://github.com/linceufpa/PIDAlgoritmoGenetico/tree/main/))
+- **Oséias Dias de Farias**, 2023: [Desenvolvimento de protótipo e gêmeo digital como ferramenta para um laboratório virtual com foco em modelagem e controle de sistemas dinâmicos (Aeropêndulo)](https://bdm.ufpa.br/items/ac964542-d071-43c4-b8f8-036cba6fdd82)
+- **Elenildo Cássio Santos dos Santos**, 2023: [Modelagem e controle de sistema fotovoltaico para rastreamento do ponto de máxima potência](https://bdm.ufpa.br/items/122bb641-ddbc-4eb9-aab7-3198331e8bb3)
+- **Kevin Martins Medeiros**, 2023: [Modelos de previsão de vazão afluente da UHE-Tucuruí: uma abordagem com redes neurais LSTM e CNN](https://bdm.ufpa.br/items/ad03475d-4ba4-489a-bc99-244195cdf28d)
+- **Klarissa Carvalho de Souza**, 2023: [Identificação não-linear no espaço de estados por regressão esparsa de bancada motor-gerador](https://bdm.ufpa.br/items/c143afc1-8c9e-415f-a0f7-a01138b90ba5)
+- **Lyandra Araújo da Silva**, 2023: [Energia solar fotovoltaica: estudo de caso, viabilidade técnica e financeira para atendimento de prédio comercial em Tucuruí - PA](https://bdm.ufpa.br/items/92521948-15e2-4f69-8bf2-53c93f282cfc)
+- **Yuri de Oliveira Cota**, 2023
+- **Ayla Lis Lopes Santos**, 2022: [Previsão de vazão afluente da UHE-Tucuruí por redes neurais recorrentes LSTM](https://bdm.ufpa.br/items/bb3e5ca8-fd2d-46e1-a3da-a24d976f27ee)
+- **Marcio Gabriel dos Santos de Araújo**, 2022
+- **Talita Agnes da Cunha Araújo**, 2022
+- **Paulo Ítalo Moreira da Silva** e **Nielson Miranda Faria**, 2014: [Estratégia de controle PI com adaptação fuzzy no acionamento elétrico por orientação de campo do motor de indução](https://bdm.ufpa.br/items/c0ac52c3-12cc-441c-8976-c682e95887ab)
+:::
+
+### Em andamento
+
+::: {.site-lista-pubs}
+- **Marcos Vitor Feitosa Carneiro da Costa**: controle preditivo (MPC) embarcado em Arduino.
+:::
