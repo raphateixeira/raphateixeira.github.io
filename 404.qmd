@@ -16,7 +16,7 @@ toc: false
   if (m) { location.replace(lince + "/" + m[1] + (m[2] || "/") + h); return; }
   if (/^\/Orientacoes\/?(index\.html)?$/.test(p)) {
     var ancora = { "#analise-dga": "/AnaliseDGA/", "#malaria": "/DiagnosticoMalaria/", "#pid-ag": "/PIDAlgoritmoGenetico/" };
-    location.replace(lince + (ancora[h] || "/Pesquisadores/")); return;
+    location.replace(ancora[h] ? lince + ancora[h] : "/Publicacoes/"); return;
   }
 })();
 </script>
